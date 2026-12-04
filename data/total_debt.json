@@ -1,8 +1,8 @@
 {
   "id": "total_debt",
   "source": "Derived",
-  "updated": "2026-12-03T05:58:31.427311+00:00",
-  "count": 8445,
+  "updated": "2026-12-04T06:39:10.100301+00:00",
+  "count": 8446,
   "records": [
     {
       "date": "1993-04-01",
@@ -33783,6 +33783,10 @@
     {
       "date": "2026-12-01",
       "value": 40849591170710.37
+    },
+    {
+      "date": "2026-12-02",
+      "value": 40850688793544.69
     }
   ],
   "label": "Total public debt outstanding (USD)",
