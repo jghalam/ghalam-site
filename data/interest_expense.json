@@ -1,8 +1,8 @@
 {
   "id": "interest_expense",
   "source": "Treasury Fiscal Data",
-  "updated": "2026-12-04T06:39:03.223250+00:00",
-  "count": 7397,
+  "updated": "2026-12-05T14:58:05.379318+00:00",
+  "count": 7435,
   "records": [
     {
       "date": "2010-05-31",
@@ -36988,6 +36988,196 @@
       "date": "2026-10-31",
       "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
       "month_expense_amt": 406265494.07
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 45006031484.36
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 15596831223.85
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 2011111666.93
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 12653033992.72
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 2337076740.61
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 559663.86
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 224082754.26
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 24602634455.48
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 939557761.92
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 246399727.04
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 181155880.44
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 2551471.93
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 50131612.78
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": -135211734.94
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": -108656988.58
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": -207203622.51
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": -3053891.38
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 65818937.78
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 323055376.86
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 42640.27
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON PUBLIC ISSUES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": -446688200.41
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": -398926.35
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": 942125283.84
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": -133765462.97
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": 13946006267.87
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": 11254987913.91
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "expense_category": "INTEREST EXPENSE ON GOVT ACCOUNT SERIES",
+      "month_expense_amt": 395539124.85
     }
   ]
 }
