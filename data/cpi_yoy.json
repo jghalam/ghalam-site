@@ -1,8 +1,8 @@
 {
   "id": "cpi_yoy",
   "source": "Derived",
-  "updated": "2026-12-09T19:46:43.932537+00:00",
-  "count": 945,
+  "updated": "2026-12-10T21:42:29.944606+00:00",
+  "count": 946,
   "records": [
     {
       "date": "1948-01-01",
@@ -3783,6 +3783,10 @@
     {
       "date": "2026-10-01",
       "value": 4.081
+    },
+    {
+      "date": "2026-11-01",
+      "value": 3.733
     }
   ],
   "label": "CPI, year-over-year % change",
