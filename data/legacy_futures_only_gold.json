@@ -1,8 +1,8 @@
 {
   "id": "legacy_futures_only_gold",
   "source": "CFTC",
-  "updated": "2026-12-10T21:42:28.924283+00:00",
-  "count": 2245,
+  "updated": "2026-12-11T22:43:04.741709+00:00",
+  "count": 2247,
   "records": [
     {
       "date": "1986-01-15T00:00:00.000",
@@ -710,19 +710,19 @@
     },
     {
       "date": "1989-02-28T00:00:00.000",
-      "open_interest": 1906.0,
-      "noncommercial_long": 1072.0,
-      "noncommercial_short": 0.0,
-      "commercial_long": 620.0,
-      "commercial_short": 1654.0
-    },
-    {
-      "date": "1989-02-28T00:00:00.000",
       "open_interest": 165774.0,
       "noncommercial_long": 4394.0,
       "noncommercial_short": 32432.0,
       "commercial_long": 116638.0,
       "commercial_short": 72416.0
+    },
+    {
+      "date": "1989-02-28T00:00:00.000",
+      "open_interest": 1906.0,
+      "noncommercial_long": 1072.0,
+      "noncommercial_short": 0.0,
+      "commercial_long": 620.0,
+      "commercial_short": 1654.0
     },
     {
       "date": "1989-03-15T00:00:00.000",
@@ -7070,19 +7070,19 @@
     },
     {
       "date": "2006-04-18T00:00:00.000",
-      "open_interest": 17077.0,
-      "noncommercial_long": 5666.0,
-      "noncommercial_short": 5227.0,
-      "commercial_long": 2394.0,
-      "commercial_short": 5459.0
-    },
-    {
-      "date": "2006-04-18T00:00:00.000",
       "open_interest": 353757.0,
       "noncommercial_long": 177870.0,
       "noncommercial_short": 47576.0,
       "commercial_long": 58342.0,
       "commercial_short": 230866.0
+    },
+    {
+      "date": "2006-04-18T00:00:00.000",
+      "open_interest": 17077.0,
+      "noncommercial_long": 5666.0,
+      "noncommercial_short": 5227.0,
+      "commercial_long": 2394.0,
+      "commercial_short": 5459.0
     },
     {
       "date": "2006-04-25T00:00:00.000",
@@ -7150,14 +7150,6 @@
     },
     {
       "date": "2006-05-23T00:00:00.000",
-      "open_interest": 316143.0,
-      "noncommercial_long": 144247.0,
-      "noncommercial_short": 33149.0,
-      "commercial_long": 61059.0,
-      "commercial_short": 210062.0
-    },
-    {
-      "date": "2006-05-23T00:00:00.000",
       "open_interest": 24200.0,
       "noncommercial_long": 5361.0,
       "noncommercial_short": 3191.0,
@@ -7165,12 +7157,12 @@
       "commercial_short": 10321.0
     },
     {
-      "date": "2006-05-30T00:00:00.000",
-      "open_interest": 19677.0,
-      "noncommercial_long": 4865.0,
-      "noncommercial_short": 490.0,
-      "commercial_long": 3392.0,
-      "commercial_short": 13255.0
+      "date": "2006-05-23T00:00:00.000",
+      "open_interest": 316143.0,
+      "noncommercial_long": 144247.0,
+      "noncommercial_short": 33149.0,
+      "commercial_long": 61059.0,
+      "commercial_short": 210062.0
     },
     {
       "date": "2006-05-30T00:00:00.000",
@@ -7179,6 +7171,14 @@
       "noncommercial_short": 31988.0,
       "commercial_long": 78942.0,
       "commercial_short": 218251.0
+    },
+    {
+      "date": "2006-05-30T00:00:00.000",
+      "open_interest": 19677.0,
+      "noncommercial_long": 4865.0,
+      "noncommercial_short": 490.0,
+      "commercial_long": 3392.0,
+      "commercial_short": 13255.0
     },
     {
       "date": "2006-06-06T00:00:00.000",
@@ -7214,19 +7214,19 @@
     },
     {
       "date": "2006-06-20T00:00:00.000",
-      "open_interest": 288148.0,
-      "noncommercial_long": 131864.0,
-      "noncommercial_short": 41643.0,
-      "commercial_long": 58813.0,
-      "commercial_short": 181084.0
-    },
-    {
-      "date": "2006-06-20T00:00:00.000",
       "open_interest": 22685.0,
       "noncommercial_long": 6742.0,
       "noncommercial_short": 2233.0,
       "commercial_long": 3183.0,
       "commercial_short": 13811.0
+    },
+    {
+      "date": "2006-06-20T00:00:00.000",
+      "open_interest": 288148.0,
+      "noncommercial_long": 131864.0,
+      "noncommercial_short": 41643.0,
+      "commercial_long": 58813.0,
+      "commercial_short": 181084.0
     },
     {
       "date": "2006-06-27T00:00:00.000",
@@ -7310,19 +7310,19 @@
     },
     {
       "date": "2006-08-01T00:00:00.000",
-      "open_interest": 304907.0,
-      "noncommercial_long": 132781.0,
-      "noncommercial_short": 30020.0,
-      "commercial_long": 59866.0,
-      "commercial_short": 198299.0
-    },
-    {
-      "date": "2006-08-01T00:00:00.000",
       "open_interest": 24512.0,
       "noncommercial_long": 6080.0,
       "noncommercial_short": 1469.0,
       "commercial_long": 4386.0,
       "commercial_short": 15654.0
+    },
+    {
+      "date": "2006-08-01T00:00:00.000",
+      "open_interest": 304907.0,
+      "noncommercial_long": 132781.0,
+      "noncommercial_short": 30020.0,
+      "commercial_long": 59866.0,
+      "commercial_short": 198299.0
     },
     {
       "date": "2006-08-08T00:00:00.000",
@@ -7358,19 +7358,19 @@
     },
     {
       "date": "2006-08-22T00:00:00.000",
-      "open_interest": 306171.0,
-      "noncommercial_long": 128897.0,
-      "noncommercial_short": 32949.0,
-      "commercial_long": 64509.0,
-      "commercial_short": 192582.0
-    },
-    {
-      "date": "2006-08-22T00:00:00.000",
       "open_interest": 31222.0,
       "noncommercial_long": 6485.0,
       "noncommercial_short": 2428.0,
       "commercial_long": 4800.0,
       "commercial_short": 19389.0
+    },
+    {
+      "date": "2006-08-22T00:00:00.000",
+      "open_interest": 306171.0,
+      "noncommercial_long": 128897.0,
+      "noncommercial_short": 32949.0,
+      "commercial_long": 64509.0,
+      "commercial_short": 192582.0
     },
     {
       "date": "2006-08-29T00:00:00.000",
@@ -7406,14 +7406,6 @@
     },
     {
       "date": "2006-09-12T00:00:00.000",
-      "open_interest": 310510.0,
-      "noncommercial_long": 121455.0,
-      "noncommercial_short": 37233.0,
-      "commercial_long": 76201.0,
-      "commercial_short": 186896.0
-    },
-    {
-      "date": "2006-09-12T00:00:00.000",
       "open_interest": 36419.0,
       "noncommercial_long": 4513.0,
       "noncommercial_short": 10513.0,
@@ -7421,12 +7413,12 @@
       "commercial_short": 13923.0
     },
     {
-      "date": "2006-09-19T00:00:00.000",
-      "open_interest": 41036.0,
-      "noncommercial_long": 3974.0,
-      "noncommercial_short": 12297.0,
-      "commercial_long": 16558.0,
-      "commercial_short": 16745.0
+      "date": "2006-09-12T00:00:00.000",
+      "open_interest": 310510.0,
+      "noncommercial_long": 121455.0,
+      "noncommercial_short": 37233.0,
+      "commercial_long": 76201.0,
+      "commercial_short": 186896.0
     },
     {
       "date": "2006-09-19T00:00:00.000",
@@ -7435,6 +7427,14 @@
       "noncommercial_short": 38251.0,
       "commercial_long": 86123.0,
       "commercial_short": 188048.0
+    },
+    {
+      "date": "2006-09-19T00:00:00.000",
+      "open_interest": 41036.0,
+      "noncommercial_long": 3974.0,
+      "noncommercial_short": 12297.0,
+      "commercial_long": 16558.0,
+      "commercial_short": 16745.0
     },
     {
       "date": "2006-09-26T00:00:00.000",
@@ -7454,14 +7454,6 @@
     },
     {
       "date": "2006-10-03T00:00:00.000",
-      "open_interest": 330065.0,
-      "noncommercial_long": 107570.0,
-      "noncommercial_short": 38136.0,
-      "commercial_long": 88721.0,
-      "commercial_short": 180715.0
-    },
-    {
-      "date": "2006-10-03T00:00:00.000",
       "open_interest": 39005.0,
       "noncommercial_long": 3957.0,
       "noncommercial_short": 10089.0,
@@ -7469,12 +7461,12 @@
       "commercial_short": 16130.0
     },
     {
-      "date": "2006-10-10T00:00:00.000",
-      "open_interest": 42577.0,
-      "noncommercial_long": 5125.0,
-      "noncommercial_short": 10161.0,
-      "commercial_long": 17070.0,
-      "commercial_short": 19851.0
+      "date": "2006-10-03T00:00:00.000",
+      "open_interest": 330065.0,
+      "noncommercial_long": 107570.0,
+      "noncommercial_short": 38136.0,
+      "commercial_long": 88721.0,
+      "commercial_short": 180715.0
     },
     {
       "date": "2006-10-10T00:00:00.000",
@@ -7485,12 +7477,12 @@
       "commercial_short": 177763.0
     },
     {
-      "date": "2006-10-17T00:00:00.000",
-      "open_interest": 329875.0,
-      "noncommercial_long": 107993.0,
-      "noncommercial_short": 46734.0,
-      "commercial_long": 92428.0,
-      "commercial_short": 175566.0
+      "date": "2006-10-10T00:00:00.000",
+      "open_interest": 42577.0,
+      "noncommercial_long": 5125.0,
+      "noncommercial_short": 10161.0,
+      "commercial_long": 17070.0,
+      "commercial_short": 19851.0
     },
     {
       "date": "2006-10-17T00:00:00.000",
@@ -7499,6 +7491,14 @@
       "noncommercial_short": 6541.0,
       "commercial_long": 13985.0,
       "commercial_short": 24238.0
+    },
+    {
+      "date": "2006-10-17T00:00:00.000",
+      "open_interest": 329875.0,
+      "noncommercial_long": 107993.0,
+      "noncommercial_short": 46734.0,
+      "commercial_long": 92428.0,
+      "commercial_short": 175566.0
     },
     {
       "date": "2006-10-24T00:00:00.000",
@@ -7582,14 +7582,6 @@
     },
     {
       "date": "2006-11-28T00:00:00.000",
-      "open_interest": 50655.0,
-      "noncommercial_long": 14419.0,
-      "noncommercial_short": 5774.0,
-      "commercial_long": 5348.0,
-      "commercial_short": 32147.0
-    },
-    {
-      "date": "2006-11-28T00:00:00.000",
       "open_interest": 349517.0,
       "noncommercial_long": 120078.0,
       "noncommercial_short": 40212.0,
@@ -7597,12 +7589,12 @@
       "commercial_short": 197104.0
     },
     {
-      "date": "2006-12-05T00:00:00.000",
-      "open_interest": 47355.0,
-      "noncommercial_long": 17332.0,
-      "noncommercial_short": 6720.0,
-      "commercial_long": 3594.0,
-      "commercial_short": 29848.0
+      "date": "2006-11-28T00:00:00.000",
+      "open_interest": 50655.0,
+      "noncommercial_long": 14419.0,
+      "noncommercial_short": 5774.0,
+      "commercial_long": 5348.0,
+      "commercial_short": 32147.0
     },
     {
       "date": "2006-12-05T00:00:00.000",
@@ -7611,6 +7603,14 @@
       "noncommercial_short": 38506.0,
       "commercial_long": 70965.0,
       "commercial_short": 191133.0
+    },
+    {
+      "date": "2006-12-05T00:00:00.000",
+      "open_interest": 47355.0,
+      "noncommercial_long": 17332.0,
+      "noncommercial_short": 6720.0,
+      "commercial_long": 3594.0,
+      "commercial_short": 29848.0
     },
     {
       "date": "2006-12-12T00:00:00.000",
@@ -7630,14 +7630,6 @@
     },
     {
       "date": "2006-12-19T00:00:00.000",
-      "open_interest": 337096.0,
-      "noncommercial_long": 109682.0,
-      "noncommercial_short": 39789.0,
-      "commercial_long": 89467.0,
-      "commercial_short": 191199.0
-    },
-    {
-      "date": "2006-12-19T00:00:00.000",
       "open_interest": 42779.0,
       "noncommercial_long": 11806.0,
       "noncommercial_short": 5173.0,
@@ -7645,12 +7637,12 @@
       "commercial_short": 24960.0
     },
     {
-      "date": "2006-12-26T00:00:00.000",
-      "open_interest": 340473.0,
-      "noncommercial_long": 110486.0,
-      "noncommercial_short": 42394.0,
-      "commercial_long": 89611.0,
-      "commercial_short": 192679.0
+      "date": "2006-12-19T00:00:00.000",
+      "open_interest": 337096.0,
+      "noncommercial_long": 109682.0,
+      "noncommercial_short": 39789.0,
+      "commercial_long": 89467.0,
+      "commercial_short": 191199.0
     },
     {
       "date": "2006-12-26T00:00:00.000",
@@ -7659,6 +7651,14 @@
       "noncommercial_short": 5214.0,
       "commercial_long": 8036.0,
       "commercial_short": 25477.0
+    },
+    {
+      "date": "2006-12-26T00:00:00.000",
+      "open_interest": 340473.0,
+      "noncommercial_long": 110486.0,
+      "noncommercial_short": 42394.0,
+      "commercial_long": 89611.0,
+      "commercial_short": 192679.0
     },
     {
       "date": "2007-01-03T00:00:00.000",
@@ -7742,14 +7742,6 @@
     },
     {
       "date": "2007-02-06T00:00:00.000",
-      "open_interest": 360936.0,
-      "noncommercial_long": 151891.0,
-      "noncommercial_short": 43345.0,
-      "commercial_long": 75896.0,
-      "commercial_short": 222560.0
-    },
-    {
-      "date": "2007-02-06T00:00:00.000",
       "open_interest": 38492.0,
       "noncommercial_long": 10773.0,
       "noncommercial_short": 4713.0,
@@ -7757,12 +7749,12 @@
       "commercial_short": 22297.0
     },
     {
-      "date": "2007-02-13T00:00:00.000",
-      "open_interest": 383169.0,
-      "noncommercial_long": 167479.0,
-      "noncommercial_short": 42729.0,
-      "commercial_long": 75344.0,
-      "commercial_short": 240808.0
+      "date": "2007-02-06T00:00:00.000",
+      "open_interest": 360936.0,
+      "noncommercial_long": 151891.0,
+      "noncommercial_short": 43345.0,
+      "commercial_long": 75896.0,
+      "commercial_short": 222560.0
     },
     {
       "date": "2007-02-13T00:00:00.000",
@@ -7771,6 +7763,14 @@
       "noncommercial_short": 3390.0,
       "commercial_long": 5499.0,
       "commercial_short": 24880.0
+    },
+    {
+      "date": "2007-02-13T00:00:00.000",
+      "open_interest": 383169.0,
+      "noncommercial_long": 167479.0,
+      "noncommercial_short": 42729.0,
+      "commercial_long": 75344.0,
+      "commercial_short": 240808.0
     },
     {
       "date": "2007-02-20T00:00:00.000",
@@ -7806,14 +7806,6 @@
     },
     {
       "date": "2007-03-06T00:00:00.000",
-      "open_interest": 382550.0,
-      "noncommercial_long": 136421.0,
-      "noncommercial_short": 34723.0,
-      "commercial_long": 97335.0,
-      "commercial_short": 234646.0
-    },
-    {
-      "date": "2007-03-06T00:00:00.000",
       "open_interest": 40957.0,
       "noncommercial_long": 11265.0,
       "noncommercial_short": 8229.0,
@@ -7821,12 +7813,12 @@
       "commercial_short": 24053.0
     },
     {
-      "date": "2007-03-13T00:00:00.000",
-      "open_interest": 39354.0,
-      "noncommercial_long": 10714.0,
-      "noncommercial_short": 8704.0,
-      "commercial_long": 9399.0,
-      "commercial_short": 22664.0
+      "date": "2007-03-06T00:00:00.000",
+      "open_interest": 382550.0,
+      "noncommercial_long": 136421.0,
+      "noncommercial_short": 34723.0,
+      "commercial_long": 97335.0,
+      "commercial_short": 234646.0
     },
     {
       "date": "2007-03-13T00:00:00.000",
@@ -7837,12 +7829,12 @@
       "commercial_short": 243759.0
     },
     {
-      "date": "2007-03-20T00:00:00.000",
-      "open_interest": 359726.0,
-      "noncommercial_long": 125201.0,
-      "noncommercial_short": 31777.0,
-      "commercial_long": 96485.0,
-      "commercial_short": 226379.0
+      "date": "2007-03-13T00:00:00.000",
+      "open_interest": 39354.0,
+      "noncommercial_long": 10714.0,
+      "noncommercial_short": 8704.0,
+      "commercial_long": 9399.0,
+      "commercial_short": 22664.0
     },
     {
       "date": "2007-03-20T00:00:00.000",
@@ -7851,6 +7843,14 @@
       "noncommercial_short": 6432.0,
       "commercial_long": 8512.0,
       "commercial_short": 24606.0
+    },
+    {
+      "date": "2007-03-20T00:00:00.000",
+      "open_interest": 359726.0,
+      "noncommercial_long": 125201.0,
+      "noncommercial_short": 31777.0,
+      "commercial_long": 96485.0,
+      "commercial_short": 226379.0
     },
     {
       "date": "2007-03-27T00:00:00.000",
@@ -8030,19 +8030,19 @@
     },
     {
       "date": "2007-06-12T00:00:00.000",
-      "open_interest": 412150.0,
-      "noncommercial_long": 125076.0,
-      "noncommercial_short": 49180.0,
-      "commercial_long": 133800.0,
-      "commercial_short": 231805.0
-    },
-    {
-      "date": "2007-06-12T00:00:00.000",
       "open_interest": 21638.0,
       "noncommercial_long": 4952.0,
       "noncommercial_short": 4602.0,
       "commercial_long": 3078.0,
       "commercial_short": 10931.0
+    },
+    {
+      "date": "2007-06-12T00:00:00.000",
+      "open_interest": 412150.0,
+      "noncommercial_long": 125076.0,
+      "noncommercial_short": 49180.0,
+      "commercial_long": 133800.0,
+      "commercial_short": 231805.0
     },
     {
       "date": "2007-06-19T00:00:00.000",
@@ -15870,19 +15870,19 @@
     },
     {
       "date": "2024-06-11T00:00:00.000",
-      "open_interest": 436857.0,
-      "noncommercial_long": 276769.0,
-      "noncommercial_short": 42843.0,
-      "commercial_long": 82174.0,
-      "commercial_short": 342685.0
-    },
-    {
-      "date": "2024-06-11T00:00:00.000",
       "open_interest": 32509.0,
       "noncommercial_long": 12976.0,
       "noncommercial_short": 11190.0,
       "commercial_long": 0.0,
       "commercial_short": 390.0
+    },
+    {
+      "date": "2024-06-11T00:00:00.000",
+      "open_interest": 436857.0,
+      "noncommercial_long": 276769.0,
+      "noncommercial_short": 42843.0,
+      "commercial_long": 82174.0,
+      "commercial_short": 342685.0
     },
     {
       "date": "2024-06-18T00:00:00.000",
@@ -16014,19 +16014,19 @@
     },
     {
       "date": "2024-08-20T00:00:00.000",
-      "open_interest": 44178.0,
-      "noncommercial_long": 18993.0,
-      "noncommercial_short": 9564.0,
-      "commercial_long": 0.0,
-      "commercial_short": 0.0
-    },
-    {
-      "date": "2024-08-20T00:00:00.000",
       "open_interest": 532867.0,
       "noncommercial_long": 355551.0,
       "noncommercial_short": 64298.0,
       "commercial_long": 86232.0,
       "commercial_short": 402738.0
+    },
+    {
+      "date": "2024-08-20T00:00:00.000",
+      "open_interest": 44178.0,
+      "noncommercial_long": 18993.0,
+      "noncommercial_short": 9564.0,
+      "commercial_long": 0.0,
+      "commercial_short": 0.0
     },
     {
       "date": "2024-08-27T00:00:00.000",
@@ -16174,19 +16174,19 @@
     },
     {
       "date": "2024-10-29T00:00:00.000",
-      "open_interest": 50738.0,
-      "noncommercial_long": 19626.0,
-      "noncommercial_short": 11525.0,
-      "commercial_long": 0.0,
-      "commercial_short": 0.0
-    },
-    {
-      "date": "2024-10-29T00:00:00.000",
       "open_interest": 579468.0,
       "noncommercial_long": 366636.0,
       "noncommercial_short": 87983.0,
       "commercial_long": 68935.0,
       "commercial_short": 372606.0
+    },
+    {
+      "date": "2024-10-29T00:00:00.000",
+      "open_interest": 50738.0,
+      "noncommercial_long": 19626.0,
+      "noncommercial_short": 11525.0,
+      "commercial_long": 0.0,
+      "commercial_short": 0.0
     },
     {
       "date": "2024-11-05T00:00:00.000",
@@ -16750,14 +16750,6 @@
     },
     {
       "date": "2025-07-15T00:00:00.000",
-      "open_interest": 52631.0,
-      "noncommercial_long": 15942.0,
-      "noncommercial_short": 27296.0,
-      "commercial_long": 0.0,
-      "commercial_short": 0.0
-    },
-    {
-      "date": "2025-07-15T00:00:00.000",
       "open_interest": 448531.0,
       "noncommercial_long": 270227.0,
       "noncommercial_short": 57112.0,
@@ -16765,12 +16757,12 @@
       "commercial_short": 326677.0
     },
     {
-      "date": "2025-07-22T00:00:00.000",
-      "open_interest": 489423.0,
-      "noncommercial_long": 311949.0,
-      "noncommercial_short": 58911.0,
-      "commercial_long": 76726.0,
-      "commercial_short": 359063.0
+      "date": "2025-07-15T00:00:00.000",
+      "open_interest": 52631.0,
+      "noncommercial_long": 15942.0,
+      "noncommercial_short": 27296.0,
+      "commercial_long": 0.0,
+      "commercial_short": 0.0
     },
     {
       "date": "2025-07-22T00:00:00.000",
@@ -16779,6 +16771,14 @@
       "noncommercial_short": 18165.0,
       "commercial_long": 0.0,
       "commercial_short": 0.0
+    },
+    {
+      "date": "2025-07-22T00:00:00.000",
+      "open_interest": 489423.0,
+      "noncommercial_long": 311949.0,
+      "noncommercial_short": 58911.0,
+      "commercial_long": 76726.0,
+      "commercial_short": 359063.0
     },
     {
       "date": "2025-07-29T00:00:00.000",
@@ -17054,19 +17054,19 @@
     },
     {
       "date": "2025-11-25T00:00:00.000",
-      "open_interest": 432946.0,
-      "noncommercial_long": 253266.0,
-      "noncommercial_short": 48678.0,
-      "commercial_long": 82657.0,
-      "commercial_short": 324060.0
-    },
-    {
-      "date": "2025-11-25T00:00:00.000",
       "open_interest": 44734.0,
       "noncommercial_long": 5692.0,
       "noncommercial_short": 20317.0,
       "commercial_long": 2333.0,
       "commercial_short": 199.0
+    },
+    {
+      "date": "2025-11-25T00:00:00.000",
+      "open_interest": 432946.0,
+      "noncommercial_long": 253266.0,
+      "noncommercial_short": 48678.0,
+      "commercial_long": 82657.0,
+      "commercial_short": 324060.0
     },
     {
       "date": "2025-12-02T00:00:00.000",
@@ -17342,6 +17342,14 @@
     },
     {
       "date": "2026-03-17T00:00:00.000",
+      "open_interest": 64123.0,
+      "noncommercial_long": 10754.0,
+      "noncommercial_short": 35583.0,
+      "commercial_long": 5811.0,
+      "commercial_short": 0.0
+    },
+    {
+      "date": "2026-03-17T00:00:00.000",
       "open_interest": 411388.0,
       "noncommercial_long": 215961.0,
       "noncommercial_short": 56092.0,
@@ -17349,11 +17357,11 @@
       "commercial_short": 284832.0
     },
     {
-      "date": "2026-03-17T00:00:00.000",
-      "open_interest": 64123.0,
-      "noncommercial_long": 10754.0,
-      "noncommercial_short": 35583.0,
-      "commercial_long": 5811.0,
+      "date": "2026-03-24T00:00:00.000",
+      "open_interest": 71997.0,
+      "noncommercial_long": 20512.0,
+      "noncommercial_short": 37115.0,
+      "commercial_long": 5984.0,
       "commercial_short": 0.0
     },
     {
@@ -17365,12 +17373,12 @@
       "commercial_short": 280825.0
     },
     {
-      "date": "2026-03-24T00:00:00.000",
-      "open_interest": 71997.0,
-      "noncommercial_long": 20512.0,
-      "noncommercial_short": 37115.0,
-      "commercial_long": 5984.0,
-      "commercial_short": 0.0
+      "date": "2026-03-31T00:00:00.000",
+      "open_interest": 361409.0,
+      "noncommercial_long": 207602.0,
+      "noncommercial_short": 44400.0,
+      "commercial_long": 58697.0,
+      "commercial_short": 260337.0
     },
     {
       "date": "2026-03-31T00:00:00.000",
@@ -17379,14 +17387,6 @@
       "noncommercial_short": 28583.0,
       "commercial_long": 6087.0,
       "commercial_short": 0.0
-    },
-    {
-      "date": "2026-03-31T00:00:00.000",
-      "open_interest": 361409.0,
-      "noncommercial_long": 207602.0,
-      "noncommercial_short": 44400.0,
-      "commercial_long": 58697.0,
-      "commercial_short": 260337.0
     },
     {
       "date": "2026-04-07T00:00:00.000",
@@ -17678,14 +17678,6 @@
     },
     {
       "date": "2026-08-11T00:00:00.000",
-      "open_interest": 61412.0,
-      "noncommercial_long": 14178.0,
-      "noncommercial_short": 29115.0,
-      "commercial_long": 6997.0,
-      "commercial_short": 0.0
-    },
-    {
-      "date": "2026-08-11T00:00:00.000",
       "open_interest": 400309.0,
       "noncommercial_long": 250936.0,
       "noncommercial_short": 32996.0,
@@ -17693,11 +17685,11 @@
       "commercial_short": 322025.0
     },
     {
-      "date": "2026-08-18T00:00:00.000",
-      "open_interest": 63633.0,
-      "noncommercial_long": 16602.0,
-      "noncommercial_short": 35893.0,
-      "commercial_long": 7212.0,
+      "date": "2026-08-11T00:00:00.000",
+      "open_interest": 61412.0,
+      "noncommercial_long": 14178.0,
+      "noncommercial_short": 29115.0,
+      "commercial_long": 6997.0,
       "commercial_short": 0.0
     },
     {
@@ -17706,6 +17698,14 @@
       "noncommercial_long": 3488.0,
       "noncommercial_short": 6346.0,
       "commercial_long": 0.0,
+      "commercial_short": 0.0
+    },
+    {
+      "date": "2026-08-18T00:00:00.000",
+      "open_interest": 63633.0,
+      "noncommercial_long": 16602.0,
+      "noncommercial_short": 35893.0,
+      "commercial_long": 7212.0,
       "commercial_short": 0.0
     },
     {
@@ -17806,19 +17806,19 @@
     },
     {
       "date": "2026-09-29T00:00:00.000",
-      "open_interest": 101490.0,
-      "noncommercial_long": 42570.0,
-      "noncommercial_short": 67326.0,
-      "commercial_long": 8033.0,
-      "commercial_short": 0.0
-    },
-    {
-      "date": "2026-09-29T00:00:00.000",
       "open_interest": 406456.0,
       "noncommercial_long": 249736.0,
       "noncommercial_short": 31104.0,
       "commercial_long": 58831.0,
       "commercial_short": 309798.0
+    },
+    {
+      "date": "2026-09-29T00:00:00.000",
+      "open_interest": 101490.0,
+      "noncommercial_long": 42570.0,
+      "noncommercial_short": 67326.0,
+      "commercial_long": 8033.0,
+      "commercial_short": 0.0
     },
     {
       "date": "2026-10-06T00:00:00.000",
@@ -17886,19 +17886,19 @@
     },
     {
       "date": "2026-11-03T00:00:00.000",
-      "open_interest": 399169.0,
-      "noncommercial_long": 220530.0,
-      "noncommercial_short": 40982.0,
-      "commercial_long": 64326.0,
-      "commercial_short": 269228.0
-    },
-    {
-      "date": "2026-11-03T00:00:00.000",
       "open_interest": 111271.0,
       "noncommercial_long": 54820.0,
       "noncommercial_short": 75985.0,
       "commercial_long": 8070.0,
       "commercial_short": 0.0
+    },
+    {
+      "date": "2026-11-03T00:00:00.000",
+      "open_interest": 399169.0,
+      "noncommercial_long": 220530.0,
+      "noncommercial_short": 40982.0,
+      "commercial_long": 64326.0,
+      "commercial_short": 269228.0
     },
     {
       "date": "2026-11-10T00:00:00.000",
@@ -17934,19 +17934,19 @@
     },
     {
       "date": "2026-11-24T00:00:00.000",
-      "open_interest": 124074.0,
-      "noncommercial_long": 61167.0,
-      "noncommercial_short": 65470.0,
-      "commercial_long": 8090.0,
-      "commercial_short": 0.0
-    },
-    {
-      "date": "2026-11-24T00:00:00.000",
       "open_interest": 373563.0,
       "noncommercial_long": 202707.0,
       "noncommercial_short": 45358.0,
       "commercial_long": 64935.0,
       "commercial_short": 245735.0
+    },
+    {
+      "date": "2026-11-24T00:00:00.000",
+      "open_interest": 124074.0,
+      "noncommercial_long": 61167.0,
+      "noncommercial_short": 65470.0,
+      "commercial_long": 8090.0,
+      "commercial_short": 0.0
     },
     {
       "date": "2026-12-01T00:00:00.000",
@@ -17963,6 +17963,22 @@
       "noncommercial_short": 53764.0,
       "commercial_long": 50639.0,
       "commercial_short": 222229.0
+    },
+    {
+      "date": "2026-12-08T00:00:00.000",
+      "open_interest": 63295.0,
+      "noncommercial_long": 20843.0,
+      "noncommercial_short": 40668.0,
+      "commercial_long": 7705.0,
+      "commercial_short": 0.0
+    },
+    {
+      "date": "2026-12-08T00:00:00.000",
+      "open_interest": 352525.0,
+      "noncommercial_long": 210058.0,
+      "noncommercial_short": 49798.0,
+      "commercial_long": 50115.0,
+      "commercial_short": 231378.0
     }
   ]
 }
