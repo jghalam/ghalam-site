@@ -1,127 +1,127 @@
 {
   "cpi_headline": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:32.091716+00:00",
+    "updated": "2026-12-16T01:46:30.508655+00:00",
     "count": 958
   },
   "cpi_core": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:32.959617+00:00",
+    "updated": "2026-12-16T01:46:31.286077+00:00",
     "count": 838
   },
   "pce_headline": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:38.131970+00:00",
+    "updated": "2026-12-16T01:46:32.092743+00:00",
     "count": 814
   },
   "pce_core": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:38.938647+00:00",
+    "updated": "2026-12-16T01:46:32.872665+00:00",
     "count": 814
   },
   "fed_funds": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:40.002735+00:00",
+    "updated": "2026-12-16T01:46:33.650162+00:00",
     "count": 869
   },
   "treasury_2y": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:41.280448+00:00",
-    "count": 12629
+    "updated": "2026-12-16T01:46:34.469274+00:00",
+    "count": 12630
   },
   "treasury_5y": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:45.134028+00:00",
-    "count": 16221
+    "updated": "2026-12-16T01:46:35.636416+00:00",
+    "count": 16222
   },
   "treasury_10y": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:46.096216+00:00",
-    "count": 16221
+    "updated": "2026-12-16T01:46:36.513987+00:00",
+    "count": 16222
   },
   "treasury_30y": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:47.415200+00:00",
-    "count": 12451
+    "updated": "2026-12-16T01:46:37.531641+00:00",
+    "count": 12452
   },
   "unemployment": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:50.657895+00:00",
+    "updated": "2026-12-16T01:46:38.475123+00:00",
     "count": 946
   },
   "gdp": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:51.529315+00:00",
+    "updated": "2026-12-16T01:46:39.246235+00:00",
     "count": 319
   },
   "m2": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:52.308825+00:00",
+    "updated": "2026-12-16T01:46:40.055722+00:00",
     "count": 814
   },
   "usd_broad_index": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:53.238498+00:00",
+    "updated": "2026-12-16T01:46:40.829183+00:00",
     "count": 5250
   },
   "usd_vs_eur": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:54.311496+00:00",
+    "updated": "2026-12-16T01:46:41.662787+00:00",
     "count": 7007
   },
   "usd_vs_jpy": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:57.196877+00:00",
+    "updated": "2026-12-16T01:46:42.524482+00:00",
     "count": 14022
   },
   "usd_vs_gbp": {
     "source": "FRED",
-    "updated": "2026-12-15T00:01:58.093057+00:00",
+    "updated": "2026-12-16T01:46:43.402127+00:00",
     "count": 14028
   },
   "usd_vs_cny": {
     "source": "FRED",
-    "updated": "2026-12-15T00:02:00.982179+00:00",
+    "updated": "2026-12-16T01:46:44.238653+00:00",
     "count": 11468
   },
   "sp500": {
     "source": "FRED",
-    "updated": "2026-12-15T00:02:03.312814+00:00",
-    "count": 2514
+    "updated": "2026-12-16T01:46:45.105589+00:00",
+    "count": 2512
   },
   "djia": {
     "source": "FRED",
-    "updated": "2026-12-15T00:02:06.432319+00:00",
+    "updated": "2026-12-16T01:46:45.971398+00:00",
     "count": 2512
   },
   "nasdaq_composite": {
     "source": "FRED",
-    "updated": "2026-12-15T00:02:08.759075+00:00",
-    "count": 14082
+    "updated": "2026-12-16T01:46:46.882241+00:00",
+    "count": 14083
   },
   "treasury_3mo": {
     "source": "FRED",
-    "updated": "2026-12-15T00:02:09.825050+00:00",
-    "count": 11319
+    "updated": "2026-12-16T01:46:47.793671+00:00",
+    "count": 11320
   },
   "debt_to_penny": {
     "source": "Treasury Fiscal Data",
-    "updated": "2026-12-15T00:02:14.175670+00:00",
-    "count": 8453
+    "updated": "2026-12-16T01:46:52.011724+00:00",
+    "count": 8454
   },
   "interest_expense": {
     "source": "Treasury Fiscal Data",
-    "updated": "2026-12-15T00:02:17.347872+00:00",
+    "updated": "2026-12-16T01:46:55.659542+00:00",
     "count": 7435
   },
   "deficit": {
     "source": "Treasury Fiscal Data",
-    "updated": "2026-12-15T00:02:18.879914+00:00",
+    "updated": "2026-12-16T01:46:57.859092+00:00",
     "count": 156
   },
   "legacy_futures_only_gold": {
     "source": "CFTC",
-    "updated": "2026-12-15T00:02:20.141451+00:00",
+    "updated": "2026-12-16T01:46:59.271342+00:00",
     "count": 2247
   },
   "gold_price": {
@@ -131,102 +131,102 @@
   },
   "cofer_usd_share": {
     "source": "IMF COFER",
-    "updated": "2026-12-15T00:02:20.674646+00:00",
+    "updated": "2026-12-16T01:47:01.840851+00:00",
     "count": 110
   },
   "cofer_eur_share": {
     "source": "IMF COFER",
-    "updated": "2026-12-15T00:02:20.675910+00:00",
+    "updated": "2026-12-16T01:47:01.842077+00:00",
     "count": 110
   },
   "cofer_jpy_share": {
     "source": "IMF COFER",
-    "updated": "2026-12-15T00:02:20.676974+00:00",
+    "updated": "2026-12-16T01:47:01.843026+00:00",
     "count": 110
   },
   "cofer_gbp_share": {
     "source": "IMF COFER",
-    "updated": "2026-12-15T00:02:20.678030+00:00",
+    "updated": "2026-12-16T01:47:01.843979+00:00",
     "count": 110
   },
   "cofer_cny_share": {
     "source": "IMF COFER",
-    "updated": "2026-12-15T00:02:20.679066+00:00",
+    "updated": "2026-12-16T01:47:01.844860+00:00",
     "count": 39
   },
   "cpi_yoy": {
     "source": "Derived",
-    "updated": "2026-12-15T00:02:20.724259+00:00",
+    "updated": "2026-12-16T01:47:01.882018+00:00",
     "count": 946
   },
   "cpi_core_yoy": {
     "source": "Derived",
-    "updated": "2026-12-15T00:02:20.729356+00:00",
+    "updated": "2026-12-16T01:47:01.886218+00:00",
     "count": 826
   },
   "real_yield_10y": {
     "source": "Derived",
-    "updated": "2026-12-15T00:02:20.860386+00:00",
+    "updated": "2026-12-16T01:47:02.055900+00:00",
     "count": 778
   },
   "recession_probability": {
     "source": "Derived",
-    "updated": "2026-12-15T00:02:21.060467+00:00",
-    "count": 11323
+    "updated": "2026-12-16T01:47:02.200903+00:00",
+    "count": 11324
   },
   "debt_to_gdp": {
     "source": "Derived",
-    "updated": "2026-12-15T00:02:21.159070+00:00",
+    "updated": "2026-12-16T01:47:02.273600+00:00",
     "count": 134
   },
   "total_debt": {
     "source": "Derived",
-    "updated": "2026-12-15T00:02:21.172755+00:00",
-    "count": 8453
+    "updated": "2026-12-16T01:47:02.295601+00:00",
+    "count": 8454
   },
   "forecast_cpi_yoy": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.272913+00:00",
+    "updated": "2026-12-16T01:47:02.440882+00:00",
     "count": 24
   },
   "forecast_cpi_core_yoy": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.283417+00:00",
+    "updated": "2026-12-16T01:47:02.448642+00:00",
     "count": 24
   },
   "forecast_fed_funds": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.294256+00:00",
+    "updated": "2026-12-16T01:47:02.456661+00:00",
     "count": 24
   },
   "forecast_treasury_10y": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.483236+00:00",
+    "updated": "2026-12-16T01:47:02.592857+00:00",
     "count": 180
   },
   "forecast_real_yield_10y": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.494623+00:00",
+    "updated": "2026-12-16T01:47:02.601487+00:00",
     "count": 180
   },
   "forecast_unemployment": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.507410+00:00",
+    "updated": "2026-12-16T01:47:02.611578+00:00",
     "count": 24
   },
   "forecast_debt_to_gdp": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.510121+00:00",
+    "updated": "2026-12-16T01:47:02.613591+00:00",
     "count": 8
   },
   "forecast_gold_price": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.687496+00:00",
+    "updated": "2026-12-16T01:47:02.736039+00:00",
     "count": 180
   },
   "forecast_usd_broad_index": {
     "source": "Forecast",
-    "updated": "2026-12-15T00:02:21.749194+00:00",
+    "updated": "2026-12-16T01:47:02.794479+00:00",
     "count": 180
   }
 }
