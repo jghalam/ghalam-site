@@ -1,8 +1,8 @@
 {
   "id": "debt_to_penny",
   "source": "Treasury Fiscal Data",
-  "updated": "2026-12-16T16:31:47.039449+00:00",
-  "count": 8454,
+  "updated": "2026-12-17T12:09:39.513271+00:00",
+  "count": 8455,
   "records": [
     {
       "date": "1993-04-01",
@@ -50727,6 +50727,12 @@
       "total_debt": 40813138718473.76,
       "debt_held_by_public": 33040238871833.53,
       "intragovernmental_holdings": 7772899846640.23
+    },
+    {
+      "date": "2026-12-15",
+      "total_debt": 40888775757971.03,
+      "debt_held_by_public": 33092294742603.44,
+      "intragovernmental_holdings": 7796481015367.59
     }
   ]
 }

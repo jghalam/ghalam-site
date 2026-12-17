@@ -1,8 +1,8 @@
 {
   "id": "recession_probability",
   "source": "Derived",
-  "updated": "2026-12-16T16:31:58.710090+00:00",
-  "count": 11324,
+  "updated": "2026-12-17T12:09:46.338887+00:00",
+  "count": 11325,
   "records": [
     {
       "date": "1981-08-27",
@@ -45299,6 +45299,10 @@
     {
       "date": "2026-12-14",
       "value": 19.91
+    },
+    {
+      "date": "2026-12-15",
+      "value": 20.28
     }
   ],
   "label": "12-month-ahead recession probability (Estrella-Mishkin yield curve model), %",
