@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<title>Support – gSafteyBox</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0d0f14; --surface:#161820; --border:#2a2d3a; --text:#e8eaf0; --muted:#8b8fa8; --accent:#9d93ff; --radius:14px; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.75; min-height: 100vh; }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 2rem; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(13,15,20,0.92); backdrop-filter: blur(12px); z-index: 100; }
+  nav .brand { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--accent); text-decoration: none; }
+  nav .nav-links { display: flex; gap: 2rem; list-style: none; }
+  nav .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 400; letter-spacing: 0.04em; transition: color 0.2s; }
+  nav .nav-links a:hover { color: var(--text); }
+  nav .nav-links a.active { color: var(--accent); }
+  .page-header { max-width: 760px; margin: 0 auto; padding: 3.5rem 2rem 2rem; border-bottom: 1px solid var(--border); }
+  .page-header .label { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+  .page-header h1 { font-family: 'DM Serif Display', serif; font-size: 2.4rem; font-weight: 400; color: var(--text); line-height: 1.15; }
+  .page-header .updated { margin-top: 0.75rem; font-size: 0.85rem; color: var(--muted); }
+  article { max-width: 760px; margin: 0 auto; padding: 2.5rem 2rem 4rem; }
+  article h2 { font-family: 'DM Serif Display', serif; font-size: 1.3rem; font-weight: 400; color: var(--text); margin: 2.5rem 0 0.75rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  article h2:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+  article p { color: var(--muted); margin-bottom: 1rem; }
+  article ul { color: var(--muted); padding-left: 1.5rem; margin-bottom: 1rem; }
+  article ul li { margin-bottom: 0.4rem; }
+  article strong { color: var(--text); font-weight: 500; }
+  article a { color: var(--accent); text-decoration: none; }
+  article a:hover { text-decoration: underline; }
+  .contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; text-align: center; margin-top: 1.5rem; }
+  .contact-card p { margin-bottom: 1rem; }
+  .contact-card a.btn { display: inline-block; background: var(--accent); color: #0d0f14; font-weight: 500; font-size: 0.9rem; padding: 0.6rem 1.6rem; border-radius: 100px; text-decoration: none; letter-spacing: 0.03em; transition: opacity 0.2s; }
+  .contact-card a.btn:hover { opacity: 0.85; text-decoration: none; }
+  footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @media (max-width: 600px) { nav { padding: 1rem; } nav .nav-links { gap: 1.1rem; } .page-header, article { padding-left: 1.25rem; padding-right: 1.25rem; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="brand">gSafteyBox</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html" class="active">Support</a></li>
+    <li><a href="https://ghalam.net/" target="_blank">Ghalam.net</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="label">Help</p>
+  <h1>Support</h1>
+</div>
+
+<article>
+
+  <p>gSafteyBox is a password app for iPhone. You remember one lock code, and the App gives you a strong, different password for every site. It can also hold passwords you already use. If you run into a problem or have a question, we're happy to help.</p>
+
+  <h2>Getting Help</h2>
+  <p>For questions, bug reports or feature ideas, please contact the developer directly. A short description of the problem and your iOS version helps. Please never send your lock code, recovery key or any passwords.</p>
+
+  <div class="contact-card">
+    <p>Reach out for support, bug reports, or feature requests.</p>
+    <a href="mailto:jghalam@yahoo.com?subject=gSafteyBox%20support" class="btn">Email Support</a>
+  </div>
+
+  <h2>Common Questions</h2>
+
+  <p><strong>I forgot my lock code. Can you reset it?</strong><br>
+  No. The lock code is never stored anywhere, so neither the App nor the developer can look it up or reset it. If you turned on the optional Recovery key (Settings, Recovery tab) before this happened, it lets you choose a new lock code. Without it, the entries cannot be recovered. This is the price of keeping everything private, so please set up a backup and consider the recovery key.</p>
+
+  <p><strong>What is the difference between Saved and Generated?</strong><br>
+  A <strong>Generated</strong> entry is a password the App creates for a keyword or web address, a date and your lock code. Enter the same keyword and date and you always get the same password. A <strong>Saved</strong> entry is a password you already had and typed in. It is stored locked and read-only. Saved entries are orange and Generated entries are blue.</p>
+
+  <p><strong>A site made me change my password. What do I do?</strong><br>
+  Edit the entry and change its date. The App then creates a new password for that site.</p>
+
+  <p><strong>Does gSafteyBox sync with iCloud or my other devices?</strong><br>
+  No. Your data stays on your iPhone and the App never connects to the internet. To move to a new phone, make a backup, then choose Restore on the new phone and enter the lock code that goes with that backup file.</p>
+
+  <p><strong>How do I make a backup?</strong><br>
+  Tap the ... menu in the list and choose Backup, or go to Settings, Recovery tab, Backup and import. You will be asked for Face ID and to type your lock code. Save the file somewhere safe, such as Files or iCloud Drive.</p>
+
+  <p><strong>How do I restore a backup?</strong><br>
+  On the first screen of a fresh install choose Restore from a backup, or tap the ... menu in the list and choose Restore. Pick the file and enter the lock code that was in use when you made it. If you changed your lock code afterwards, use the older code for older backups.</p>
+
+  <p><strong>How do I import from Google or Apple?</strong><br>
+  Export your passwords as a CSV file from Google Password Manager or the Apple Passwords app. In gSafteyBox open Settings, Recovery tab, Backup and import, then Import from Google or Apple (CSV). You choose what to do with every match: keep yours, replace it, or add both. When you finish, delete the CSV file, because it contains your passwords as plain text. Verification-code (2FA) setups in an Apple export are not imported.</p>
+
+  <p><strong>Can I paste a copied password on my Mac?</strong><br>
+  Yes. In Settings, Behavior tab, turn on Share copies with my other devices. Universal Clipboard needs both devices signed in to the same Apple Account with Wi-Fi, Bluetooth and Handoff on. Turn it off to keep copies on this iPhone only.</p>
+
+  <p><strong>Why does the app lock when I switch to another app?</strong><br>
+  By default the App locks the moment you leave it. In Settings, Behavior tab, you can turn off Lock when I leave the app and choose a delay of 15, 30, 45 or 60 seconds instead. Changing it needs Face ID or your passcode.</p>
+
+  <p><strong>What is the password audit?</strong><br>
+  An optional check you can turn on in Settings, Behavior tab. It colours each entry green, yellow or red, marks weak, medium and reused passwords, and suggests a fix. It runs on your iPhone and nothing is stored or sent. It is an estimate and does not check against lists of known leaks.</p>
+
+  <p><strong>What happens if I change my lock code?</strong><br>
+  The App asks how to handle your generated passwords. Choose Keep them the same, and your generated passwords turn into saved passwords so they don't change, or choose Start fresh to get new passwords, in which case you must update each site. Backups made earlier still need the old code.</p>
+
+  <p><strong>How do I delete everything?</strong><br>
+  Open Settings, Recovery tab, Danger zone, and choose Reset. You will be offered a backup first. Deleting the App also removes everything it stored.</p>
+
+
+  <h2>Privacy</h2>
+  <p>For details on how gSafteyBox handles information, please review our <a href="privacy.html">Privacy Policy</a>.</p>
+
+</article>
+
+<footer>
+  <p>© 2026 gSafteyBox &nbsp;·&nbsp; <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="https://ghalam.net/">Ghalam.net</a></p>
+</footer>
+
+</body>
+</html>
