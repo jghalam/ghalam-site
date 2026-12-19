@@ -6,15 +6,15 @@
 <link rel="icon" type="image/png" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <title>gSafteyBox – One Code, Every Password</title>
-<meta name="description" content="Remember one lock code and get a strong, different password for every site. Save the ones you already use. No account, no ads, no tracking, and the app never goes online.">
+<meta name="description" content="Remember one lock code and get a strong, different password for every site. Save the ones you already use. No account, no ads, no tracking. Optional iCloud sync keeps your devices in step.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ghalam.net/gsafteybox/">
 <meta property="og:title" content="gSafteyBox – One Code, Every Password">
-<meta property="og:description" content="Remember one lock code and get a strong, different password for every site. Save the ones you already use. No account, no ads, no tracking, and the app never goes online.">
+<meta property="og:description" content="Remember one lock code and get a strong, different password for every site. Save the ones you already use. No account, no ads, no tracking. Optional iCloud sync keeps your devices in step.">
 <meta property="og:image" content="https://ghalam.net/gsafteybox/images/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="gSafteyBox – One Code, Every Password">
-<meta name="twitter:description" content="Remember one lock code and get a strong, different password for every site. Save the ones you already use. No account, no ads, no tracking, and the app never goes online.">
+<meta name="twitter:description" content="Remember one lock code and get a strong, different password for every site. Save the ones you already use. No account, no ads, no tracking. Optional iCloud sync keeps your devices in step.">
 <meta name="twitter:image" content="https://ghalam.net/gsafteybox/images/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,8 +50,6 @@
   .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
   .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
   .soon { display: inline-block; margin-bottom: 1.25rem; font-size: 0.85rem; letter-spacing: 0.04em; color: var(--accent); border: 1px solid var(--border); background: var(--surface); padding: 0.55rem 1.3rem; border-radius: 100px; }
-  /* When the app is live: replace the .soon line with
-     <a href="APP STORE URL" class="badge-link" target="_blank"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store"></a> */
   .badge-link { display: inline-block; margin-bottom: 1.25rem; }
   .badge-link img { height: 44px; }
 
@@ -117,8 +115,8 @@
 <div class="hero">
   <img src="images/icon-512.png" alt="gSafteyBox App Icon" class="app-icon">
   <h1>One code.<br><span>Every password.</span></h1>
-  <p class="tagline">gSafteyBox creates a strong, different password for every site from a keyword and one lock code you keep in your head. Save the passwords you already use beside them. No account, no ads, and it never goes online.</p>
-  <span class="soon">Coming soon to the App Store</span>
+  <p class="tagline">gSafteyBox creates a strong, different password for every site from a keyword and one lock code you keep in your head. Save the passwords you already use beside them. No account, no ads, and it works fine offline. Sync across your devices is optional.</p>
+  <a href="https://apps.apple.com/us/app/gsafetybox/id6849268200" class="badge-link" target="_blank" rel="noopener"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store"></a>
   <div class="hero-ctas">
     <a href="support.html" class="btn-secondary">Get Support</a>
     <a href="#about" class="btn-secondary">Learn more</a>
@@ -134,7 +132,8 @@
   <h2>About gSafteyBox<span class="dot">.</span></h2>
   <p>Most people reuse a few passwords because remembering dozens is impossible. gSafteyBox takes a different route: you remember one lock code, and the App creates a long, random-looking password for each site from a keyword, a date and that code. Enter the same keyword and date again and you get the same password. Change the date when a site makes you pick a new one.</p>
   <p>Some passwords can't be changed, so gSafteyBox also lets you save the ones you already use. They sit in the same list, locked and read-only, in their own colour so you can tell them apart at a glance.</p>
-  <p>It is built to stay private. Your data never leaves your iPhone, the App locks when you leave it, and there is nothing to sign up for, nothing to sync and nothing to track.</p>
+  <p>It is built to stay private. Your data stays on your device unless you turn on iCloud sync, the App locks when you leave it, and there is nothing to sign up for and nothing to track.</p>
+  <p>Use more than one device? Turn on iCloud sync in Settings, behind Face ID, and enter the same lock code on each device. The Devices list shows each one with a status light: green when it is running, yellow when it has not been seen for a few minutes, gray when it is offline, and red when sync was turned off on it. You can rename your devices, see how much data is in iCloud, and remove devices that are gone. If two devices change the same entry, a red number on the Settings icon tells you, and the other version is kept for you to review.</p>
   <p>gSafteyBox is made by Joe Ghalam, an independent iOS developer.</p>
 </section>
 
@@ -211,9 +210,24 @@
       <p>Keep the username and a note with every entry, and set per-site password rules.</p>
     </div>
     <div class="feature-card">
+      <span class="icon">☁️</span>
+      <h3>Optional iCloud Sync</h3>
+      <p>Off by default. Turn it on to keep your entries the same on your iPhone, iPad and Mac, behind Face ID.</p>
+    </div>
+    <div class="feature-card">
+      <span class="icon">🟢</span>
+      <h3>See Your Devices</h3>
+      <p>Every device shows its name, a status light and how much data is in iCloud. Rename yours, or remove ones that are gone.</p>
+    </div>
+    <div class="feature-card">
+      <span class="icon">⚠️</span>
+      <h3>Conflict Alerts</h3>
+      <p>If two devices change the same entry, a red number on the Settings icon tells you, and nothing is lost.</p>
+    </div>
+    <div class="feature-card">
       <span class="icon">🔒</span>
       <h3>No Account, No Ads</h3>
-      <p>No sign-up, no tracking, no ads. The App never goes online.</p>
+      <p>No sign-up, no tracking, no ads. Everything works without an internet connection.</p>
     </div>
   </div>
 </section>
