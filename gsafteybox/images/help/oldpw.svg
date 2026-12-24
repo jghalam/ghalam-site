@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 560" width="300" height="560" role="img">
+<rect x="2" y="2" width="296" height="556" rx="34" fill="#11151c" fill-opacity="1"/>
+<rect x="10" y="10" width="280" height="540" rx="26" fill="#e8eef0" fill-opacity="1"/>
+<rect x="112" y="18" width="76" height="20" rx="10" fill="#11151c" fill-opacity="1"/>
+<text x="150" y="70" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1d2430" text-anchor="middle">Edit Entry</text>
+<text x="24" y="70" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#3f8f8f" text-anchor="start">Cancel</text>
+<text x="276" y="70" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#3f8f8f" text-anchor="end">Save</text>
+<rect x="20" y="96" width="260" height="56" rx="12" fill="#ffffff" fill-opacity="1"/>
+<text x="34" y="116" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7a8594" text-anchor="start">Password</text>
+<text x="34" y="140" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="500" fill="#1d2430" text-anchor="start">Tv8!zNa4uHc7</text>
+<rect x="250" y="114" width="13" height="16" rx="3" fill="none" fill-opacity="1" stroke="#3f8f8f" stroke-width="1.8"/>
+<rect x="255" y="110" width="13" height="16" rx="3" fill="none" fill-opacity="1" stroke="#3f8f8f" stroke-width="1.8"/>
+<text x="24" y="184" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#7a8594" text-anchor="start">OLD PASSWORD</text>
+<rect x="20" y="194" width="260" height="56" rx="12" fill="#ffffff" fill-opacity="1"/>
+<text x="34" y="214" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7a8594" text-anchor="start">Old · 12 characters</text>
+<text x="34" y="238" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="500" fill="#1d2430" text-anchor="start">Xk3#mQp9wLr2</text>
+<rect x="250" y="212" width="13" height="16" rx="3" fill="none" fill-opacity="1" stroke="#3f8f8f" stroke-width="1.8"/>
+<rect x="255" y="208" width="13" height="16" rx="3" fill="none" fill-opacity="1" stroke="#3f8f8f" stroke-width="1.8"/>
+<rect x="20" y="258" width="260" height="44" rx="12" fill="#ffffff" fill-opacity="1"/>
+<text x="150" y="286" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#d33" text-anchor="middle">Remove Old Password</text>
+<text x="24" y="326" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#7a8594" text-anchor="start">Use it to sign in and change the</text>
+<text x="24" y="344" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#7a8594" text-anchor="start">password at the site.</text>
+<circle cx="262" cy="192" r="13" fill="#e5484d" stroke="#fff" stroke-width="2"/>
+<text x="262" y="197" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="262" cy="256" r="13" fill="#e5484d" stroke="#fff" stroke-width="2"/>
+<text x="262" y="261" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+</svg>

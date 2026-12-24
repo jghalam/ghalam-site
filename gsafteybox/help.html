@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<title>How to Use gSafteyBox</title>
+<meta name="description" content="Step-by-step help for gSafteyBox: add and copy passwords, make a new password, scan, import, back up, and sync your devices.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ghalam.net/gsafteybox/help.html">
+<meta property="og:title" content="How to Use gSafteyBox">
+<meta property="og:image" content="https://ghalam.net/gsafteybox/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ghalam.net/gsafteybox/images/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:      #0d0f14;
+    --surface: #161820;
+    --border:  #2a2d3a;
+    --text:    #e8eaf0;
+    --muted:   #8b8fa8;
+    --accent:  #9d93ff;
+    --radius:  14px;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.7; min-height: 100vh; }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 2rem; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(13,15,20,0.92); backdrop-filter: blur(12px); z-index: 100; }
+  nav .brand { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--accent); text-decoration: none; letter-spacing: 0.02em; }
+  nav .nav-links { display: flex; gap: 2rem; list-style: none; }
+  nav .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 400; letter-spacing: 0.04em; transition: color 0.2s; }
+  nav .nav-links a:hover { color: var(--text); }
+  nav .nav-links a.active { color: var(--accent); }
+
+  .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 5rem 2rem 4rem; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(157,147,255,0.10) 0%, transparent 70%); top: -100px; left: 50%; transform: translateX(-50%); pointer-events: none; }
+  .app-icon { width: 110px; height: 110px; border-radius: 24px; box-shadow: 0 8px 40px rgba(0,0,0,0.5), 0 0 0 1px var(--border); margin-bottom: 1.75rem; object-fit: cover; }
+  .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 400; line-height: 1.15; margin-bottom: 1rem; }
+  .hero h1 span { color: var(--accent); font-style: italic; }
+  .hero .tagline { font-size: 1.1rem; color: var(--muted); max-width: 540px; margin-bottom: 2.5rem; }
+  .hero-ctas { display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap; justify-content: center; }
+  .btn-primary, .btn-secondary { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.92rem; font-weight: 500; padding: 0.75rem 1.6rem; border-radius: 100px; text-decoration: none; letter-spacing: 0.02em; transition: opacity 0.2s, transform 0.2s; }
+  .btn-primary { background: var(--accent); color: #0d0f14; }
+  .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+  .soon { display: inline-block; margin-bottom: 1.25rem; font-size: 0.85rem; letter-spacing: 0.04em; color: var(--accent); border: 1px solid var(--border); background: var(--surface); padding: 0.55rem 1.3rem; border-radius: 100px; }
+  .badge-link { display: inline-block; margin-bottom: 1.25rem; }
+  .badge-link img { height: 44px; }
+
+  .showcase { max-width: 980px; margin: 0 auto; padding: 0 2rem 1rem; }
+  .showcase img { width: 100%; height: auto; display: block; border-radius: 20px; border: 1px solid var(--border); box-shadow: 0 20px 60px rgba(0,0,0,0.45); }
+  .showcase .cap { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 0.75rem; }
+
+  section { max-width: 760px; margin: 0 auto; padding: 3rem 2rem; }
+  section + section { border-top: 1px solid var(--border); }
+  h2 { font-family: 'DM Serif Display', serif; font-size: 1.75rem; font-weight: 400; margin-bottom: 1.25rem; }
+  h2 .dot { color: var(--accent); }
+  p { color: var(--muted); margin-bottom: 1rem; }
+  p:last-child { margin-bottom: 0; }
+
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem; counter-reset: step; }
+  .step { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; counter-increment: step; }
+  .step::before { content: counter(step); display: inline-flex; align-items: center; justify-content: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent); color: #0d0f14; font-weight: 500; font-size: 0.85rem; margin-bottom: 0.7rem; }
+  .step h3 { font-size: 0.95rem; font-weight: 500; color: var(--text); margin-bottom: 0.35rem; }
+  .step p { font-size: 0.85rem; margin-bottom: 0; }
+
+  .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .feature-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; transition: border-color 0.2s, transform 0.2s; }
+  .feature-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .feature-card .icon { font-size: 1.5rem; margin-bottom: 0.6rem; display: block; }
+  .feature-card h3 { font-size: 0.95rem; font-weight: 500; color: var(--text); margin-bottom: 0.35rem; }
+  .feature-card p { font-size: 0.85rem; margin-bottom: 0; }
+
+  .links-list { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.25rem; }
+  .links-list a { display: flex; align-items: center; justify-content: space-between; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.25rem; text-decoration: none; color: var(--text); font-size: 0.92rem; font-weight: 400; transition: border-color 0.2s, transform 0.2s; }
+  .links-list a:hover { border-color: var(--accent); transform: translateX(3px); }
+  .links-list a .link-label { color: var(--accent); font-size: 0.8rem; letter-spacing: 0.04em; }
+
+  .contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; text-align: center; }
+  .contact-card p { margin-bottom: 1rem; }
+  .contact-card a.btn { display: inline-block; background: var(--accent); color: #0d0f14; font-weight: 500; font-size: 0.9rem; padding: 0.6rem 1.6rem; border-radius: 100px; text-decoration: none; letter-spacing: 0.03em; transition: opacity 0.2s; }
+  .contact-card a.btn:hover { opacity: 0.85; }
+
+  footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    nav { padding: 1rem; }
+    nav .nav-links { gap: 1.1rem; }
+    .hero { padding: 3.5rem 1.25rem 3rem; }
+    .showcase { padding: 0 1.25rem 1rem; }
+    section { padding: 2.5rem 1.25rem; }
+  }
+
+  .toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0 0; }
+  .toc a { color: var(--muted); text-decoration: none; font-size: 0.82rem; border: 1px solid var(--border); background: var(--surface); padding: 0.35rem 0.9rem; border-radius: 100px; transition: color 0.2s, border-color 0.2s; }
+  .toc a:hover { color: var(--accent); border-color: var(--accent); }
+  .page-head { max-width: 760px; margin: 0 auto; padding: 3.5rem 2rem 1rem; }
+  .page-head h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 400; line-height: 1.15; margin-bottom: 0.75rem; }
+  .page-head h1 span { color: var(--accent); font-style: italic; }
+  section h3 { font-size: 1rem; font-weight: 500; color: var(--text); margin: 1.5rem 0 0.5rem; }
+  ol, ul.list { color: var(--muted); padding-left: 1.4rem; margin-bottom: 1rem; }
+  ol li, ul.list li { margin-bottom: 0.4rem; }
+  b, strong { color: var(--text); font-weight: 500; }
+  .tip { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 0.9rem 1.2rem; margin: 1rem 0; color: var(--muted); font-size: 0.92rem; }
+  html { scroll-behavior: smooth; }
+  section { scroll-margin-top: 4.5rem; }
+  @media (max-width: 600px) { .page-head { padding: 2.5rem 1.25rem 0.5rem; } }
+
+  .guide { display: grid; grid-template-columns: 1fr 230px; gap: 2rem; align-items: start; margin: 1.25rem 0 0.5rem; }
+  .guide.two { grid-template-columns: 1fr 230px 230px; max-width: 100%; }
+  .guide figure { margin: 0; text-align: center; }
+  .guide figure img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,0.45); }
+  .guide figcaption { font-size: 0.74rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.4; }
+  .pics { display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap; margin: 1.25rem 0 0.5rem; }
+  .pics figure { margin: 0; width: 215px; text-align: center; }
+  .pics img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,0.45); }
+  .pics figcaption { font-size: 0.74rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.4; }
+  ol.bigsteps { list-style: none; padding: 0; counter-reset: b; margin: 0; }
+  ol.bigsteps li { counter-increment: b; position: relative; padding: 0 0 1.1rem 3rem; color: var(--muted); font-size: 0.98rem; }
+  ol.bigsteps li::before { content: counter(b); position: absolute; left: 0; top: 0; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--accent); color: #0d0f14; font-weight: 500; display: flex; align-items: center; justify-content: center; }
+  ol.bigsteps li b { display: block; color: var(--text); font-size: 1.02rem; margin-bottom: 0.15rem; }
+  .callnote { font-size: 0.82rem; color: var(--muted); border: 1px dashed var(--border); border-radius: 10px; padding: 0.55rem 0.9rem; margin: 0.5rem 0 1rem; }
+  .callnote .rn { display: inline-flex; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: #e5484d; color: #fff; font-size: 0.7rem; font-weight: 600; align-items: center; justify-content: center; vertical-align: middle; margin: 0 0.1rem; }
+  @media (max-width: 720px) { .guide, .guide.two { grid-template-columns: 1fr; } .guide figure { max-width: 240px; margin: 0 auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="brand">gSafteyBox</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="help.html" class="active">Help</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="https://ghalam.net/" target="_blank">Ghalam.net</a></li>
+  </ul>
+</nav>
+
+<div class="page-head">
+  <h1>How to use <span>gSafteyBox</span></h1>
+  <p>Simple steps for everything the App does, with pictures. You do not need to know anything technical. In the App, open Settings, then the About tab, then How to Use gSafteyBox to come back here.</p>
+  <div class="toc">
+    <a href="#start">1. Open the App</a><a href="#add">2. Add a password</a><a href="#use">3. Use a password</a>
+    <a href="#new">4. Make a new password</a><a href="#find">5. Find things</a><a href="#quick">6. Add quickly</a>
+    <a href="#backup">7. Back up</a><a href="#family">8. From family</a><a href="#sync">9. Sync devices</a>
+    <a href="#more">10. More</a>
+  </div>
+  <p class="callnote">The red numbers <span class="rn">1</span><span class="rn">2</span><span class="rn">3</span> in a picture are explained in the words under it. The pictures use example data.</p>
+</div>
+
+<section id="start">
+  <h2>1. Open the App<span class="dot">.</span></h2>
+  <div class="guide"><ol class="bigsteps"><li><b>Choose your lock code</b>The first time, the App asks you to make a lock code. This is the one secret you must remember. It is never saved anywhere, so nobody can look it up for you. Write it down and keep that paper somewhere safe at home.</li><li><b>Type it to open the App</b>Each time you open gSafteyBox, type your lock code and tap <b style='display:inline;font-size:inherit'>Unlock</b>. Tap the small eye to see what you typed.</li><li><b>Use Face ID if you like</b>Go to Settings, then the Behavior tab, and turn on <b style='display:inline;font-size:inherit'>Unlock with Face ID</b>. After that you can open the App with your face or fingerprint. Your lock code still works.</li><li><b>The App locks itself</b>When you leave the App, it locks. You can change how fast in Settings, Behavior.</li></ol><figure><img src="images/help/lock.svg" alt="Step 1: the eye shows your code. Step 2: Unlock. Step 3: Face ID." loading="lazy"><figcaption>Step 1: the eye shows your code. Step 2: Unlock. Step 3: Face ID.</figcaption></figure></div>
+</section>
+
+<section id="add">
+  <h2>2. Add a password<span class="dot">.</span></h2>
+  <p>There are two kinds. A <b>generated</b> password is made for you, new and strong, shown in blue. A <b>saved</b> password is one you already use that you cannot change, shown in orange.</p>
+  <div class="guide"><ol class="bigsteps"><li><b>Tap the plus</b>It is at the top right of the main list, next to the dots.</li><li><b>Choose Create New…</b>A small menu opens. Tap <b style='display:inline;font-size:inherit'>Create New…</b></li><li><b>Pick the kind</b>At the top of the form choose <b style='display:inline;font-size:inherit'>Generate password</b> for a new one, or <b style='display:inline;font-size:inherit'>Save existing password</b> if you already have it and will type it in.</li><li><b>Fill in the site</b>Type the site name or its web address, for example amazon.com. Adding your username, an account type and a note helps later, but they are optional.</li><li><b>Tap Save</b>The entry now shows in your list.</li></ol><div class="pics" style="flex-direction:column;align-items:center;margin:0"><figure><img src="images/help/plus.svg" alt="Tap +, then Create New…" loading="lazy"><figcaption>Tap +, then Create New…</figcaption></figure><figure><img src="images/help/add.svg" alt="The new entry form. 3 is Save." loading="lazy"><figcaption>The new entry form. 3 is Save.</figcaption></figure></div></div>
+  <div class="tip">Some sites make you change your password now and then. Open the entry, tap Edit and follow the steps in section 4.</div>
+</section>
+
+<section id="use">
+  <h2>3. Use a password<span class="dot">.</span></h2>
+  <div class="guide"><ol class="bigsteps"><li><b>Find the entry</b>Scroll the list, or type in the search box at the top. The letters on the right edge jump to that letter.</li><li><b>Copy it fast</b>Tap the small <b style='display:inline;font-size:inherit'>copy icon</b> on the right of the entry and the password is copied.</li><li><b>Or open the entry</b>Tap the entry itself to open it. Tap <b style='display:inline;font-size:inherit'>Tap to reveal</b> to see the password. Tap <b style='display:inline;font-size:inherit'>Copy Password</b> to copy it.</li><li><b>Paste it on the site</b>Go to the site or App, touch the password box, and choose Paste. The copy erases itself after 60 seconds.</li></ol><figure><img src="images/help/detail.svg" alt="1: copy the username. 2: reveal the password. 3: copy the password." loading="lazy"><figcaption>1: copy the username. 2: reveal the password. 3: copy the password.</figcaption></figure></div>
+  <div class="tip">Want to paste on your Mac or iPad too? In Settings, Behavior, turn on <b>Share copies with my other devices</b>. Turn it off to keep copies on this phone only.</div>
+</section>
+
+<section id="new">
+  <h2>4. Make a new password<span class="dot">.</span></h2>
+  <p>Use this if a site was hacked, someone may know your password, or the site asks you to change it. Nothing happens until you tap <b>Save</b>, and <b>Cancel</b> throws the change away.</p>
+  <div class="guide"><ol class="bigsteps"><li><b>Open the entry and tap Edit</b>Face ID asks if it is you. This keeps a stranger holding your phone from changing things.</li><li><b>Tap New Password</b>For a blue (generated) entry, a new password appears at once. For an orange (saved) entry, a small menu asks: choose <b style='display:inline;font-size:inherit'>Generate One</b> to have it made for you, or <b style='display:inline;font-size:inherit'>Use My Own…</b> to type your own twice.</li><li><b>Check the Current and New passwords</b>The screen shows both, each with a copy icon. If you change your mind, tap <b style='display:inline;font-size:inherit'>Undo New Password</b>.</li><li><b>Tap Save</b>Confirm with Face ID. The new password is now your password in the App.</li><li><b>Change it on the site</b>Open the website, sign in with the <b style='display:inline;font-size:inherit'>old</b> password and set the <b style='display:inline;font-size:inherit'>new</b> one. Copy each from the App so you do not have to type them.</li><li><b>Remove the old password later</b>The old password stays in the entry until you tap <b style='display:inline;font-size:inherit'>Remove Old Password</b> and Save. Do that once the site accepts the new one.</li></ol><div class="pics" style="flex-direction:column;align-items:center;margin:0"><figure><img src="images/help/newpw.svg" alt="1: New Password. 2: Current and New side by side. 3: Save." loading="lazy"><figcaption>1: New Password. 2: Current and New side by side. 3: Save.</figcaption></figure><figure><img src="images/help/oldpw.svg" alt="After saving: 1 is the old password to copy. 2 removes it." loading="lazy"><figcaption>After saving: 1 is the old password to copy. 2 removes it.</figcaption></figure></div></div>
+</section>
+
+<section id="find">
+  <h2>5. Find things<span class="dot">.</span></h2>
+  <div class="guide"><ol class="bigsteps"><li><b>Search</b>Type part of a name, site, username or note in the search box.</li><li><b>Tap Saved or Generated</b>The two colored buttons show only that kind. Tap the button again to see everything.</li><li><b>Pick an account type</b>The <b style='display:inline;font-size:inherit'>Category</b> button shows only mail, bank, shopping and so on. You pick the type when you edit an entry.</li><li><b>Use an import button</b>After you import from someone, a button with their name appears. Tap it to see only those entries, tap again to clear it.</li></ol><figure><img src="images/help/filters.svg" alt="1: the button for one import. 2: a tag on each of its entries." loading="lazy"><figcaption>1: the button for one import. 2: a tag on each of its entries.</figcaption></figure></div>
+  <div class="tip">Tidy-up tools live in <b>Settings, Behavior</b>: <b>Suggest Categories…</b> picks account types for you (on your phone only, and you check them first), <b>Clean Up Names…</b> turns web addresses into names, and <b>Find Duplicates…</b> removes extra copies. Turn on <b>Password audit</b> to color entries green, yellow or red and see which passwords are weak or repeated.</div>
+</section>
+
+<section id="quick">
+  <h2>6. Add quickly<span class="dot">.</span></h2>
+  <ol class="bigsteps">
+    <li><b>From a photo of a list</b>Tap the plus, then <b style='display:inline;font-size:inherit'>Scan a List…</b>. Choose a photo of a printed or handwritten list, tick the lines you want, then tap Add.</li>
+    <li><b>From one photo</b>Start a new entry and tap <b style='display:inline;font-size:inherit'>Scan from a Photo…</b>. Take a photo or choose a screenshot, tap each line to say whether it is the site, the username or the password, then tap Use.</li>
+    <li><b>From Safari</b>In Safari, tap the Share button and choose gSafteyBox. The site opens as a new entry.</li>
+    <li><b>From Google or Apple Passwords</b>In Settings, Behavior, tap <b style='display:inline;font-size:inherit'>Import from Google or Apple (CSV)…</b> and choose the file you exported. For every site you already have, choose to keep yours, replace it, or add both. Afterwards delete that file, because it shows every password in plain text.</li>
+  </ol>
+  <p>Photos are read on your phone only. They are never sent anywhere.</p>
+</section>
+
+<section id="backup">
+  <h2>7. Back up your passwords<span class="dot">.</span></h2>
+  <p>A backup is a file you keep safe, in case you lose or change your phone.</p>
+  <div class="guide"><ol class="bigsteps"><li><b>Tap the three dots</b>They are at the top right of the main list.</li><li><b>Tap Backup…</b>Face ID asks if it is you, then you type your lock code.</li><li><b>Save the file</b>Put it somewhere safe, such as iCloud Drive or a USB drive. The file is locked, and only your lock code opens it.</li><li><b>To bring a backup back</b>Tap the dots, tap <b style='display:inline;font-size:inherit'>Import…</b>, choose the file and type the lock code that was used when you made it. Entries you already have are not changed.</li></ol><figure><img src="images/help/menu.svg" alt="1: the three dots. 2: Backup…. 3: Import…." loading="lazy"><figcaption>1: the three dots. 2: Backup…. 3: Import….</figcaption></figure></div>
+  <div class="tip"><b>New phone?</b> Install the App, and on the first screen choose <b>Restore from a Backup</b>, pick your file and type its lock code. Do this only to move your own passwords, because it replaces everything in the App.</div>
+</section>
+
+<section id="family">
+  <h2>8. Get passwords from a family member<span class="dot">.</span></h2>
+  <p>A family member can share their passwords with you. You keep one lock code of your own, and their passwords join your list.</p>
+  <div class="guide"><ol class="bigsteps"><li><b>They make a backup</b>They follow section 7 on their phone.</li><li><b>They send you two things</b>The backup file and their lock code. Send them in two separate messages, never together.</li><li><b>You tap … then Import…</b>Choose their file. When asked, type <b style='display:inline;font-size:inherit'>their</b> lock code, not yours.</li><li><b>Name the import</b>The App says you are importing a backup from someone else. It suggests the name “Import”. Type something clearer, like their first name, then tap Import.</li><li><b>Use the new entries</b>Their entries appear in your list with that name as a tag. They open with your own lock code, so you never need theirs again. Delete the messages they sent you.</li></ol><figure><img src="images/help/importname.svg" alt="1: the warning. 2: type a name. 3: Import." loading="lazy"><figcaption>1: the warning. 2: type a name. 3: Import.</figcaption></figure></div>
+  <div class="tip"><b>When they send an updated backup:</b> import it the same way. New entries are added, and entries you never changed are updated. Anything you made yourself, or changed, is never overwritten. Entries they deleted are not deleted on your phone.</div>
+</section>
+
+<section id="sync">
+  <h2>9. Use the App on more than one device<span class="dot">.</span></h2>
+  <p>Sync keeps your passwords the same on your iPhone, iPad and Mac. It is off until you turn it on, and you need the same Apple ID on each device.</p>
+  <div class="guide"><ol class="bigsteps"><li><b>Turn it on</b>On your first device go to Settings, Behavior, and turn on <b style='display:inline;font-size:inherit'>iCloud sync</b>. Face ID confirms it is you.</li><li><b>Join from the next device</b>Install the App on the other device, choose to join iCloud sync, and type the <b style='display:inline;font-size:inherit'>same lock code</b>. Keep all devices on the same App version.</li><li><b>Watch the sync button</b>A small button appears beside the title. <b style='display:inline;font-size:inherit'>Green</b> means another device is connected. <b style='display:inline;font-size:inherit'>Yellow</b> means it is still looking. A red number means two devices changed the same entry. Tap the button to open the Sync screen.</li><li><b>Fix conflicts</b>In the Sync screen tap <b style='display:inline;font-size:inherit'>Conflicts</b>. Both versions are kept. Choose which to keep for each, or tap <b style='display:inline;font-size:inherit'>Apply to All</b>.</li><li><b>Turn it off</b>At the bottom of the Sync screen tap <b style='display:inline;font-size:inherit'>Turn Off iCloud Sync…</b> Choose this device only, or every device. Each device keeps its own copy of your entries.</li></ol><figure><img src="images/help/sync.svg" alt="1: the sync button, 2: the status, 3: turn sync off." loading="lazy"><figcaption>1: the sync button, 2: the status, 3: turn sync off.</figcaption></figure></div>
+</section>
+
+<section id="more">
+  <h2>10. More<span class="dot">.</span></h2>
+  <ul class="list">
+    <li><b>Forgot your lock code?</b> If you turned on a recovery key in Settings, Recovery, use it on the unlock screen (“I forgot my lock code”). Without one, nothing can open your passwords, so turn it on and keep it safe.</li>
+    <li><b>Text too small or too big?</b> Settings, System, Text size.</li>
+    <li><b>Colors and themes:</b> Settings, System. Saved is always orange and Generated always blue.</li>
+    <li><b>Version and help:</b> Settings, About.</li>
+  </ul>
+  <div class="contact-card" style="margin-top:1.5rem">
+    <p>Still stuck? Visit the support page or write to Joe directly.</p>
+    <a href="support.html" class="btn">Get Support</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 gSafteyBox &nbsp;·&nbsp; <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="support.html">Support</a> &nbsp;·&nbsp; <a href="https://ghalam.net/">Ghalam.net</a></p>
+</footer>
+
+</body>
+</html>

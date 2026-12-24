@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 560" width="300" height="560" role="img">
+<rect x="2" y="2" width="296" height="556" rx="34" fill="#11151c" fill-opacity="1"/>
+<rect x="10" y="10" width="280" height="540" rx="26" fill="#e8eef0" fill-opacity="1"/>
+<rect x="112" y="18" width="76" height="20" rx="10" fill="#11151c" fill-opacity="1"/>
+<rect x="10" y="10" width="280" height="540" rx="26" fill="#8fb3bb" fill-opacity="1"/>
+<circle cx="150" cy="150" r="44" fill="#3b2f8f"/>
+<rect x="133" y="138" width="34" height="30" rx="6" fill="#e0a640" fill-opacity="1"/>
+<path d="M139 138v-9a11 11 0 0122 0v9" fill="none" stroke="#c9ccd6" stroke-width="5"/>
+<text x="150" y="236" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1d2430" text-anchor="middle">gSafteyBox</text>
+<rect x="34" y="270" width="232" height="52" rx="14" fill="#ffffff" fill-opacity="0.9"/>
+<text x="52" y="302" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#1d2430" text-anchor="start">●●●●●●●●●●</text>
+<ellipse cx="244" cy="296" rx="9" ry="6" fill="none" stroke="#7a8594" stroke-width="1.8"/>
+<circle cx="244" cy="296" r="2.5" fill="#7a8594"/>
+<rect x="34" y="342" width="232" height="50" rx="25" fill="#3f8f8f" fill-opacity="1"/>
+<text x="150" y="373" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#fff" text-anchor="middle">Unlock</text>
+<text x="150" y="430" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#1d2430" text-anchor="middle">Or use Face ID</text>
+<circle cx="248" cy="276" r="13" fill="#e5484d" stroke="#fff" stroke-width="2"/>
+<text x="248" y="281" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="52" cy="367" r="13" fill="#e5484d" stroke="#fff" stroke-width="2"/>
+<text x="52" y="372" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="150" cy="448" r="13" fill="#e5484d" stroke="#fff" stroke-width="2"/>
+<text x="150" y="453" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+</svg>
