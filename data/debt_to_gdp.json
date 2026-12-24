@@ -1,7 +1,7 @@
 {
   "id": "debt_to_gdp",
   "source": "Derived",
-  "updated": "2026-12-23T12:56:04.722021+00:00",
+  "updated": "2026-12-24T13:01:43.544481+00:00",
   "count": 134,
   "records": [
     {
@@ -538,7 +538,7 @@
     },
     {
       "date": "2026-07-01",
-      "value": 119.16
+      "value": 119.12
     }
   ],
   "label": "Total public debt as % of nominal GDP",

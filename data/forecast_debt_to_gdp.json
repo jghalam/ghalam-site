@@ -1,63 +1,63 @@
 {
   "id": "forecast_debt_to_gdp",
   "source": "Forecast",
-  "updated": "2026-12-23T12:56:05.024866+00:00",
+  "updated": "2026-12-24T13:01:43.844361+00:00",
   "count": 8,
   "records": [
     {
       "date": "2026-09-30",
-      "value": 119.4163,
-      "lower": 117.038,
-      "upper": 121.7946
+      "value": 119.3747,
+      "lower": 116.9961,
+      "upper": 121.7532
     },
     {
       "date": "2026-12-30",
-      "value": 119.4244,
-      "lower": 116.061,
-      "upper": 122.7878
+      "value": 119.3732,
+      "lower": 116.0094,
+      "upper": 122.737
     },
     {
       "date": "2027-03-31",
-      "value": 119.4325,
-      "lower": 115.3132,
-      "upper": 123.5519
+      "value": 119.3717,
+      "lower": 115.252,
+      "upper": 123.4915
     },
     {
       "date": "2027-06-30",
-      "value": 119.4406,
-      "lower": 114.684,
-      "upper": 124.1972
+      "value": 119.3702,
+      "lower": 114.6131,
+      "upper": 124.1273
     },
     {
       "date": "2027-09-29",
-      "value": 119.4488,
-      "lower": 114.1307,
-      "upper": 124.7668
+      "value": 119.3688,
+      "lower": 114.0502,
+      "upper": 124.6874
     },
     {
       "date": "2027-12-29",
-      "value": 119.4569,
-      "lower": 113.6313,
-      "upper": 125.2825
+      "value": 119.3673,
+      "lower": 113.541,
+      "upper": 125.1935
     },
     {
       "date": "2028-03-29",
-      "value": 119.465,
-      "lower": 113.1726,
-      "upper": 125.7574
+      "value": 119.3658,
+      "lower": 113.0727,
+      "upper": 125.6589
     },
     {
       "date": "2028-06-28",
-      "value": 119.4731,
-      "lower": 112.7463,
-      "upper": 126.2
+      "value": 119.3643,
+      "lower": 112.6368,
+      "upper": 126.0919
     }
   ],
   "method": "Holt linear trend (double exponential smoothing)",
   "forecast_of": "debt_to_gdp",
   "alpha": 0.8,
   "beta": 0.3,
-  "residual_sigma": 1.858,
+  "residual_sigma": 1.8582,
   "fit_points_used": 134,
   "confidence_level": "~80%"
 }
