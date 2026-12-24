@@ -127,6 +127,13 @@
   .callnote { font-size: 0.82rem; color: var(--muted); border: 1px dashed var(--border); border-radius: 10px; padding: 0.55rem 0.9rem; margin: 0.5rem 0 1rem; }
   .callnote .rn { display: inline-flex; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: #e5484d; color: #fff; font-size: 0.7rem; font-weight: 600; align-items: center; justify-content: center; vertical-align: middle; margin: 0 0.1rem; }
   @media (max-width: 720px) { .guide, .guide.two { grid-template-columns: 1fr; } .guide figure { max-width: 240px; margin: 0 auto; } }
+
+  html, body { overflow-x: hidden; max-width: 100%; }
+  @media (max-width: 600px) {
+    nav { flex-wrap: wrap; gap: 0.4rem 1rem; padding: 0.8rem 1rem; }
+    nav .nav-links { flex-wrap: wrap; gap: 0.35rem 1rem; }
+    nav .nav-links a { font-size: 0.82rem; letter-spacing: 0; }
+  }
 </style>
 </head>
 <body>
