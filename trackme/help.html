@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<title>Help &amp; User Guide – TrackMe Tools</title>
+<meta name="description" content="How to use and set up TrackMe Tools: recording, auto-pause, map and auto-zoom, G-Force and Launch, Navigate, offline map, GPX import and export, Apple Health, and settings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0d0f14; --surface:#161820; --border:#2a2d3a; --text:#e8eaf0; --muted:#8b8fa8; --accent:#3d9bff; --green:#34c759; --red:#ff453a; --blue:#4f8cff; --orange:#ff9f0a; --radius:14px; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.75; }
+  nav.top { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 2rem; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(13,15,20,0.92); backdrop-filter: blur(12px); z-index: 100; }
+  nav.top .brand { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--accent); text-decoration: none; }
+  nav.top ul { display: flex; gap: 2rem; list-style: none; }
+  nav.top a { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 400; letter-spacing: 0.04em; }
+  nav.top a:hover { color: var(--text); }
+  nav.top a.active { color: var(--accent); }
+  .page-header { max-width: 1040px; margin: 0 auto; padding: 3.5rem 2rem 2rem; border-bottom: 1px solid var(--border); }
+  .label { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+  h1 { font-family: 'DM Serif Display', serif; font-size: 2.6rem; font-weight: 400; line-height: 1.15; }
+  .lede { color: var(--muted); max-width: 640px; margin-top: 1rem; }
+  .layout { max-width: 1040px; margin: 0 auto; padding: 2rem; display: grid; grid-template-columns: 220px 1fr; gap: 3rem; }
+  aside { position: sticky; top: 5.5rem; align-self: start; max-height: calc(100vh - 7rem); overflow: auto; font-size: 0.88rem; }
+  aside p { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.72rem; color: var(--muted); margin: 1rem 0 0.3rem; }
+  aside a { display: block; color: var(--muted); text-decoration: none; padding: 0.15rem 0; line-height: 1.5; }
+  aside a:hover { color: var(--accent); }
+  main { min-width: 0; }
+  section { padding-bottom: 1rem; }
+  h2 { font-family: 'DM Serif Display', serif; font-size: 1.6rem; font-weight: 400; margin: 3rem 0 0.8rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  section:first-of-type h2 { border-top: none; padding-top: 0; margin-top: 0; }
+  h3 { font-size: 1.02rem; font-weight: 500; margin: 1.6rem 0 0.4rem; }
+  p { color: var(--muted); margin-bottom: 1rem; }
+  p strong, li strong { color: var(--text); font-weight: 500; }
+  ul, ol { color: var(--muted); margin: 0 0 1rem 1.3rem; }
+  li { margin-bottom: 0.35rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code, .kbd { font-family: ui-monospace, Menlo, monospace; font-size: 0.85em; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 0.05rem 0.4rem; color: var(--text); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.4rem; margin: 1.2rem 0; }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+  .tip { border-left: 3px solid var(--accent); }
+  .warn { border-left: 3px solid var(--orange); }
+  .tip .t, .warn .t { font-weight: 500; color: var(--text); margin-bottom: 0.3rem; }
+  .figure { margin: 1.4rem 0; }
+  .figure figcaption { font-size: 0.84rem; color: var(--muted); margin-top: 0.5rem; }
+  svg.fig { width: 100%; height: auto; display: block; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+  .two { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: 2rem; align-items: start; }
+  .two svg { width: 100%; height: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: 0.93rem; }
+  th, td { text-align: left; padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--border); color: var(--muted); vertical-align: top; }
+  th { color: var(--text); font-weight: 500; }
+  td:first-child { color: var(--text); }
+  .dim { color: var(--muted); }
+  .num { display: inline-flex; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: #fff; font-size: 0.8rem; font-weight: 500; align-items: center; justify-content: center; margin-right: 0.5rem; flex: none; }
+  ol.callouts { list-style: none; margin: 0; }
+  ol.callouts li { display: flex; align-items: flex-start; }
+  .sw { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%; margin-right: 0.4em; vertical-align: -0.05em; }
+  footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
+  footer a { color: var(--muted); }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } aside { position: static; max-height: none; } .two { grid-template-columns: 1fr; } nav.top ul { gap: 1rem; } }
+  @media (max-width: 600px) { nav.top { padding: 1rem; } .page-header, .layout { padding-left: 1.25rem; padding-right: 1.25rem; } h1 { font-size: 2.1rem; } }
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <a href="index.html" class="brand">TrackMe</a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="help.html" class="active">Help</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="https://ghalam.net/" target="_blank" rel="noopener">Ghalam.net</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="label">User guide</p>
+  <h1>Help &amp; User Guide</h1>
+  <p class="lede">Everything about recording, navigating and reviewing your tracks, and how to set TrackMe Tools up the way you like it. Pictures on this page are simplified drawings of the screens, so they stay accurate across iPhone sizes and languages.</p>
+</div>
+
+<div class="layout">
+
+<aside>
+  <p>Start here</p>
+  <a href="#quick-start">Quick start</a>
+  <a href="#permissions">Location permission</a>
+  <a href="#tabs">The five tabs</a>
+  <p>Recording</p>
+  <a href="#record">The Record screen</a>
+  <a href="#activities">Activities</a>
+  <a href="#tiles">Data boxes &amp; speaking</a>
+  <a href="#map">Map, follow &amp; auto-zoom</a>
+  <a href="#auto-pause">Auto-pause</a>
+  <a href="#waypoints">Waypoints &amp; photos</a>
+  <p>Tools</p>
+  <a href="#dashboard">Dashboard</a>
+  <a href="#gforce">G-Force &amp; Launch</a>
+  <a href="#navigate">Navigate a saved route</a>
+  <a href="#offline">Offline plain map</a>
+  <p>Your tracks</p>
+  <a href="#tracks">Tracks &amp; track details</a>
+  <a href="#import-export">Import, export &amp; backup</a>
+  <a href="#health">Apple Health</a>
+  <p>Setup</p>
+  <a href="#settings">Settings reference</a>
+  <a href="#battery">Battery &amp; accuracy tips</a>
+  <a href="#troubleshooting">Troubleshooting</a>
+  <a href="#privacy">Privacy at a glance</a>
+</aside>
+
+<main>
+
+<section id="quick-start">
+<h2>Quick start</h2>
+<ol>
+  <li>Open <strong>Record</strong> and allow location access when iOS asks. Choose <strong>Precise Location</strong> so tracks are accurate.</li>
+  <li>Pick an <strong>Activity</strong> (hike, bike, run, travel&hellip;) in the Activity row above the data boxes.</li>
+  <li>Wait until the GPS band above the activity row says <em>signal good</em> (you will see the accuracy in meters or feet).</li>
+  <li>Tap <strong>Start</strong>. TrackMe records in the background, even with the screen off or another app open.</li>
+  <li>Tap <strong>Pause</strong> any time, and <strong>Stop</strong> when you are done. The track is saved and appears in the <strong>Tracks</strong> tab.</li>
+</ol>
+<div class="card tip"><p class="t">No account, no cloud</p><p>TrackMe has no sign-in, no analytics and no iCloud. Your tracks live on your iPhone. Export a GPX file or a backup whenever you want a copy.</p></div>
+</section>
+
+<section id="permissions">
+<h2>Location permission</h2>
+<p>TrackMe needs your location to record. For tracks that keep recording with the screen off, set Location to <strong>Always</strong> or allow it <strong>While Using the App</strong> (TrackMe keeps recording in the background once you have started). Check it in <strong>Settings &rarr; Privacy &amp; About &rarr; Location access</strong>, which also has a shortcut to the iOS Location settings.</p>
+<ul>
+  <li><strong>Precise Location must be on.</strong> If it is off, iOS gives approximate positions and tracks will be wrong. TrackMe shows a warning when this happens.</li>
+  <li>Sky view matters: GPS is best outdoors. Inside buildings, under dense tree cover or in canyons, accuracy drops and the GPS band turns yellow or red.</li>
+</ul>
+</section>
+
+<section id="tabs">
+<h2>The five tabs</h2>
+<svg viewBox="0 0 640 150" class="fig" role="img" aria-label="Tab bar with Record, Dashboard, G-Force, Tracks and Settings">
+  <rect x="20" y="40" width="600" height="70" rx="35" fill="#1e2029" stroke="#2a2d3a"/>
+  <g font-size="12" text-anchor="middle" fill="#8b8fa8">
+    <rect x="30" y="48" width="106" height="54" rx="27" fill="#2a2d3a"/>
+    <circle cx="83" cy="68" r="11" fill="#e5534b"/><circle cx="83" cy="68" r="4" fill="#1e2029"/>
+    <text x="83" y="95" fill="#e5534b">Record</text>
+    <circle cx="204" cy="68" r="11" fill="none" stroke="#8b8fa8" stroke-width="2.5"/><path d="M204 68 L210 62" stroke="#8b8fa8" stroke-width="2.5"/>
+    <text x="204" y="95">Dashboard</text>
+    <circle cx="326" cy="68" r="10" fill="none" stroke="#8b8fa8" stroke-width="2.5"/><path d="M326 54v28M312 68h28" stroke="#8b8fa8" stroke-width="2"/>
+    <text x="326" y="95">G-Force</text>
+    <path d="M436 58l8-3 8 3 8-3v24l-8 3-8-3-8 3z" fill="#8b8fa8"/>
+    <text x="448" y="95">Tracks</text>
+    <circle cx="565" cy="68" r="11" fill="#8b8fa8"/><circle cx="565" cy="68" r="4" fill="#1e2029"/>
+    <text x="565" y="95">Settings</text>
+  </g>
+</svg>
+<table>
+  <tr><th>Tab</th><th>What it is for</th></tr>
+  <tr><td>Record</td><td>Map, live data boxes, Start / Pause / Stop, Navigate, waypoints.</td></tr>
+  <tr><td>Dashboard</td><td>A large speedometer-style readout you can glance at on a mount.</td></tr>
+  <tr><td>G-Force</td><td>Live acceleration, braking and cornering forces, peaks, and the Launch timer.</td></tr>
+  <tr><td>Tracks</td><td>Everything you have recorded or imported, with details, export and backup.</td></tr>
+  <tr><td>Settings</td><td>Recording options, auto-pause, units, map and night mode, Apple Health, privacy and help.</td></tr>
+</table>
+</section>
+
+<section id="record">
+<h2>The Record screen</h2>
+<div class="two">
+<svg viewBox="0 0 300 600" role="img" aria-label="Annotated Record screen" class="fig" style="background:#0d0f14">
+  <rect x="2" y="2" width="296" height="596" rx="34" fill="#11141b" stroke="#3a3d4c" stroke-width="3"/>
+  <clipPath id="mapclip"><rect x="10" y="10" width="280" height="250" rx="26"/></clipPath>
+  <g clip-path="url(#mapclip)">
+    <rect x="10" y="10" width="280" height="250" fill="#14332f"/>
+    <path d="M10 180 Q90 120 150 150 T290 100" stroke="#3b4658" stroke-width="10" fill="none"/>
+    <path d="M60 10 Q100 120 150 150 T200 260" stroke="#3b4658" stroke-width="7" fill="none"/>
+    <path d="M30 220 Q80 200 120 190 T150 150" stroke="#e5534b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="150" cy="150" r="10" fill="#4f8cff" stroke="#fff" stroke-width="3"/>
+  </g>
+  <circle cx="262" cy="150" r="17" fill="#1f2230"/><path d="M262 140l8 20-8-5-8 5z" fill="#e5534b"/>
+  <circle cx="262" cy="108" r="17" fill="#1f2230"/><circle cx="259" cy="105" r="7" fill="none" stroke="#e5534b" stroke-width="2.5"/><path d="M264.5 110.5L271 117" stroke="#e5534b" stroke-width="3" stroke-linecap="round"/><text x="259" y="108.5" font-size="8" font-weight="700" fill="#e5534b" text-anchor="middle">A</text>
+  <rect x="10" y="260" width="280" height="30" fill="#3d3213"/><text x="22" y="280" fill="#d9c27a" font-size="13">GPS signal good · ±5 m</text>
+  <text x="22" y="322" fill="#8b8fa8" font-size="13">Activity</text>
+  <text x="278" y="322" fill="#e5534b" font-size="13" text-anchor="end">Hike ⌃</text>
+  <g>
+    <rect x="16" y="338" width="86" height="62" rx="10" fill="#1d1f27"/><text x="26" y="356" fill="#8b8fa8" font-size="10">TIME</text><text x="26" y="386" fill="#fff" font-size="22">00:00</text>
+    <rect x="107" y="338" width="86" height="62" rx="10" fill="#1d1f27"/><text x="117" y="356" fill="#8b8fa8" font-size="10">DISTANCE</text><text x="117" y="386" fill="#fff" font-size="22">0 ft</text>
+    <rect x="198" y="338" width="86" height="62" rx="10" fill="#1d1f27"/><text x="208" y="356" fill="#8b8fa8" font-size="10">SPEED</text><text x="208" y="386" fill="#fff" font-size="22">0.0</text>
+    <rect x="16" y="408" width="86" height="62" rx="10" fill="#1d1f27"/><text x="26" y="426" fill="#8b8fa8" font-size="10">AVG SPEED</text><text x="26" y="456" fill="#fff" font-size="22">0.0</text>
+    <rect x="107" y="408" width="86" height="62" rx="10" fill="#1d1f27"/><text x="117" y="426" fill="#8b8fa8" font-size="10">CLIMB</text><text x="117" y="456" fill="#fff" font-size="22">0 ft</text>
+    <rect x="198" y="408" width="86" height="62" rx="10" fill="#1d1f27"/><text x="208" y="426" fill="#8b8fa8" font-size="10">ALTITUDE</text><text x="208" y="456" fill="#fff" font-size="22">120</text>
+  </g>
+  <rect x="16" y="486" width="130" height="40" rx="20" fill="#34a853"/><text x="81" y="512" fill="#fff" font-size="15" text-anchor="middle">▶ Start</text>
+  <rect x="154" y="486" width="130" height="40" rx="20" fill="#2f6fd0"/><text x="219" y="512" fill="#fff" font-size="15" text-anchor="middle">◆ Navigate</text>
+  <rect x="26" y="548" width="248" height="38" rx="19" fill="#1e2029" stroke="#2a2d3a"/>
+  <g fill="#8b8fa8" font-size="8" text-anchor="middle"><text x="50" y="580" fill="#e5534b">Record</text><text x="100" y="580">Dashboard</text><text x="150" y="580">G-Force</text><text x="200" y="580">Tracks</text><text x="248" y="580">Settings</text></g>
+  <g font-size="12" fill="#fff" text-anchor="middle" font-weight="500">
+    <circle cx="26" cy="40" r="11" fill="#3d9bff"/><text x="26" y="44">1</text>
+    <circle cx="240" cy="176" r="11" fill="#3d9bff"/><text x="240" y="180">2</text>
+    <circle cx="262" cy="78" r="11" fill="#3d9bff"/><text x="262" y="82">3</text>
+    <circle cx="150" cy="404" r="10" fill="#3d9bff"/><text x="150" y="408">4</text>
+    <circle cx="150" cy="478" r="10" fill="#3d9bff"/><text x="150" y="482">5</text>
+  </g>
+  <circle cx="272" cy="275" r="10" fill="#3d9bff"/><text x="272" y="279" font-size="12" fill="#fff" text-anchor="middle" font-weight="500">6</text>
+</svg>
+<ol class="callouts">
+  <li><span class="num">1</span><span><strong>Map.</strong> Your position (blue dot) and the route you are recording. Pinch or drag to look around.</span></li>
+  <li><span class="num">2</span><span><strong>Follow button.</strong> Re-centers the map on you. Tap again to cycle north-up and heading-up.</span></li>
+  <li><span class="num">3</span><span><strong>Auto-zoom button.</strong> The magnifier with an &ldquo;A&rdquo;. Blue means the map zooms in and out with your speed. It turns gray as soon as you touch the map yourself.</span></li>
+  <li><span class="num">4</span><span><strong>Data boxes.</strong> Time, distance, speed, average speed, climb, altitude. Tap a box to hear it spoken (can be turned off).</span></li>
+  <li><span class="num">5</span><span><strong>Start / Navigate.</strong> Start records. Navigate follows a saved route.</span></li>
+  <li><span class="num">6</span><span><strong>GPS band.</strong> Shows signal quality and accuracy so you know when to start.</span></li>
+</ol>
+</div>
+<p>While you record, <strong>Start</strong> becomes <strong>Pause</strong> and <strong>Stop</strong>, and a <strong>Mark</strong> button lets you drop waypoints. A Live Activity on the lock screen and in the Dynamic Island shows your time and a data readout without unlocking the phone.</p>
+</section>
+
+<section id="activities">
+<h2>Activities</h2>
+<p>The activity you pick tunes how TrackMe works: what counts as &ldquo;moving&rdquo;, how quickly the speed readout follows changes, whether you see speed or pace, and the default auto-pause speed.</p>
+<table>
+  <tr><th>Activity</th><th>Shows</th><th>Notes</th></tr>
+  <tr><td>Mountain Bike, Road Bike</td><td>Speed</td><td>Cycling thresholds; both are sent to Apple Health as cycling.</td></tr>
+  <tr><td>Hike, Walk, Run</td><td>Pace</td><td>Lower stand-still thresholds so slow walking still counts as moving.</td></tr>
+  <tr><td>Travel</td><td>Speed</td><td>For cars, trains and boats. Not sent to Apple Health.</td></tr>
+  <tr><td>Other</td><td>Speed</td><td>A neutral setting for anything else.</td></tr>
+</table>
+<p>You can change the activity of a saved track from its detail screen. The distance, moving time and speed statistics are recalculated for the new activity.</p>
+</section>
+
+<section id="tiles">
+<h2>Data boxes &amp; speaking</h2>
+<p>The data boxes on Record and the large readouts on Dashboard update about once per second. They keep updating when you are not recording, so you can use TrackMe as a live speedometer, altimeter and compass.</p>
+<ul>
+  <li><strong>Tap to hear it.</strong> Tapping a box speaks its value, which is handy on a bike mount with headphones. Turn this off in <strong>Settings &rarr; Display &rarr; Voice &rarr; Tap a data box to hear it</strong>.</li>
+  <li><strong>Spoken markers.</strong> TrackMe can announce a mile or kilometer, or a time marker, automatically while you record. Choose the interval and the details spoken in Settings.</li>
+  <li><strong>Time vs. moving time.</strong> Time is the time the recording clock ran. Moving time counts only the time you were actually moving, so it is never longer than Time.</li>
+  <li><strong>Units.</strong> Metric or imperial in Settings. Speeds, distances and elevations all follow it.</li>
+</ul>
+</section>
+
+<section id="map">
+<h2>Map, follow &amp; auto-zoom</h2>
+
+<h3>Follow modes</h3>
+<ul>
+  <li><strong>North up</strong>: the map stays fixed with north at the top and your dot moves.</li>
+  <li><strong>Heading up</strong>: the map turns so your direction of travel is at the top of the phone. This is the default. When you move very slowly TrackMe uses the phone&rsquo;s compass for the heading.</li>
+  <li><strong>Off</strong>: free look. As soon as you drag or pinch the map, following stops so the map never fights you. Tap the follow arrow to come back.</li>
+</ul>
+<p>Choose your preferred starting mode in <strong>Settings &rarr; Display &rarr; Map &rarr; Map follows you</strong>.</p>
+
+<h3>Auto-zoom</h3>
+<p>When auto-zoom is on (blue button), the map pulls back as you speed up, so you can see the road ahead at 60 mph and the trail details at walking pace. The camera moves in steps with a small buffer around each speed limit, and it glides between steps instead of jumping, so the map does not bounce when your speed hovers near a limit. It works whether or not you are recording.</p>
+<p>The moment you drag or pinch the map, auto-zoom turns itself off (the button turns gray) and the map stays exactly as you set it. Tap the button to switch it back on; if the map had wandered away it also re-centers on you.</p>
+
+<figure class="figure">
+<svg viewBox="0 0 640 300" role="img" aria-label="Camera distance rises in steps from 250 meters when slow to 2,500 meters at 100 mph and above" class="fig">
+<line x1="84" y1="250.0" x2="620" y2="250.0" stroke="#2a2d3a"/><text x="76" y="254.0" text-anchor="end" fill="#8b8fa8" font-size="11">0 m</text><line x1="84" y1="205.8" x2="620" y2="205.8" stroke="#2a2d3a"/><text x="76" y="209.8" text-anchor="end" fill="#8b8fa8" font-size="11">500 m</text><line x1="84" y1="161.5" x2="620" y2="161.5" stroke="#2a2d3a"/><text x="76" y="165.5" text-anchor="end" fill="#8b8fa8" font-size="11">1000 m</text><line x1="84" y1="117.3" x2="620" y2="117.3" stroke="#2a2d3a"/><text x="76" y="121.3" text-anchor="end" fill="#8b8fa8" font-size="11">1500 m</text><line x1="84" y1="73.1" x2="620" y2="73.1" stroke="#2a2d3a"/><text x="76" y="77.1" text-anchor="end" fill="#8b8fa8" font-size="11">2000 m</text><line x1="84" y1="28.8" x2="620" y2="28.8" stroke="#2a2d3a"/><text x="76" y="32.8" text-anchor="end" fill="#8b8fa8" font-size="11">2500 m</text><text x="84.0" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">0</text><text x="132.7" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">10</text><text x="181.5" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">20</text><text x="230.2" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">30</text><text x="278.9" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">40</text><text x="327.6" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">50</text><text x="376.4" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">60</text><text x="425.1" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">70</text><text x="473.8" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">80</text><text x="522.5" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">90</text><text x="571.3" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">100</text><text x="620.0" y="268" text-anchor="middle" fill="#8b8fa8" font-size="11">110</text>
+<path d="M84.0,227.9 L132.7,227.9 L132.7,214.6 L181.5,214.6 L181.5,201.3 L205.8,201.3 L205.8,188.1 L254.5,188.1 L254.5,143.8 L303.3,143.8 L303.3,90.8 L352.0,90.8 L352.0,64.2 L400.7,64.2 L400.7,55.4 L449.5,55.4 L449.5,46.5 L498.2,46.5 L498.2,37.7 L571.3,37.7 L571.3,28.8 L620.0,28.8" fill="none" stroke="#3d9bff" stroke-width="3" stroke-linejoin="round"/>
+<text x="352.0" y="292" text-anchor="middle" fill="#8b8fa8" font-size="12">Speed (mph)</text>
+<text x="16" y="135.0" fill="#8b8fa8" font-size="12" transform="rotate(-90 16 135.0)" text-anchor="middle">Camera height</text>
+<text x="93.74545454545455" y="243.9" fill="#e8eaf0" font-size="11">walking &amp; cycling</text>
+<text x="308.1454545454545" y="78.8" fill="#e8eaf0" font-size="11">highway</text>
+</svg>
+<figcaption>Camera height (how far above the map TrackMe looks) for each speed range.</figcaption>
+</figure>
+<table>
+  <tr><th>Speed</th><th>Camera height</th><th>Screen shows (width)</th></tr>
+<tr><td>Under 10 mph <span class='dim'>(under 16 km/h)</span></td><td>250 m</td><td>about 594 ft</td></tr><tr><td>10 mph <span class='dim'>(16 km/h)</span></td><td>400 m</td><td>about 951 ft</td></tr><tr><td>20 mph <span class='dim'>(32 km/h)</span></td><td>550 m</td><td>about 0.25 mi</td></tr><tr><td>25 mph <span class='dim'>(40 km/h)</span></td><td>700 m</td><td>about 0.32 mi</td></tr><tr><td>35 mph <span class='dim'>(56 km/h)</span></td><td>1,200 m</td><td>about 0.54 mi</td></tr><tr><td>45 mph <span class='dim'>(72 km/h)</span></td><td>1,800 m</td><td>about 0.81 mi</td></tr><tr><td>55 mph <span class='dim'>(89 km/h)</span></td><td>2,100 m</td><td>about 0.95 mi</td></tr><tr><td>65 mph <span class='dim'>(105 km/h)</span></td><td>2,200 m</td><td>about 0.99 mi</td></tr><tr><td>75 mph <span class='dim'>(121 km/h)</span></td><td>2,300 m</td><td>about 1.04 mi</td></tr><tr><td>85 mph <span class='dim'>(137 km/h)</span></td><td>2,400 m</td><td>about 1.08 mi</td></tr><tr><td>100 and up mph <span class='dim'>(161+ km/h)</span></td><td>2,500 m</td><td>about 1.13 mi</td></tr>
+</table>
+<p class="dim">Screen width is an approximation for a standard top-down view.</p>
+</section>
+
+<section id="auto-pause">
+<h2>Auto-pause</h2>
+<p>With auto-pause on, recording pauses by itself about 10 seconds after you stop moving, and resumes when you move faster than the limit again. The timer, distance and moving time do not run while auto-paused, so traffic lights and photo stops do not inflate your time.</p>
+<svg viewBox="0 0 640 150" class="fig" role="img" aria-label="Timeline: moving, 10 second wait, auto-paused, moving again">
+  <rect x="30" y="40" width="190" height="34" rx="6" fill="#2f9e57"/><text x="125" y="62" text-anchor="middle" font-size="13" fill="#fff">Moving · recorded</text>
+  <rect x="222" y="40" width="50" height="34" rx="6" fill="#6b7280"/><text x="247" y="62" text-anchor="middle" font-size="11" fill="#fff">~10 s</text>
+  <rect x="274" y="40" width="190" height="34" rx="6" fill="#b7791f"/><text x="369" y="62" text-anchor="middle" font-size="13" fill="#fff">Auto-paused · not counted</text>
+  <rect x="466" y="40" width="144" height="34" rx="6" fill="#2f9e57"/><text x="538" y="62" text-anchor="middle" font-size="13" fill="#fff">Moving again</text>
+  <path d="M247 90v18M274 90v18M466 90v18" stroke="#8b8fa8"/>
+  <g font-size="11" fill="#8b8fa8" text-anchor="middle"><text x="247" y="124">you stop</text><text x="274" y="138">pause begins</text><text x="466" y="124">you move faster than the limit</text></g>
+</svg>
+<h3>Set it per activity</h3>
+<p>Go to <strong>Settings &rarr; Recording &rarr; Auto-pause</strong>. Turn the main switch on, then set the speed limit for each activity with its stepper. Walking and hiking need a lower limit than cycling or driving, because you move more slowly.</p>
+<div class="card tip">
+  <p class="t">Turn auto-pause off for one activity</p>
+  <p>Press the minus button until the value reads <strong>Off</strong> (0 mph / 0 km/h). That activity never auto-pauses, while the others keep their limits. This is useful for a slow trail run, a boat, or any time you want every second recorded.</p>
+</div>
+<p>You can always pause by hand with the Pause button. If you tap <strong>Resume</strong> while auto-paused, recording continues even if you are still standing, until you move again.</p>
+</section>
+
+<section id="waypoints">
+<h2>Waypoints &amp; photos</h2>
+<p>While recording, tap <strong>Mark</strong> to drop a waypoint at your current position. In the waypoint screen you can name it, add notes and attach photos with the camera. Tap <strong>Cancel</strong> to leave without saving, which discards a brand-new waypoint after a confirmation.</p>
+<ul>
+  <li>Waypoints show as pins on the map and in the track details, and they are included in GPX export.</li>
+  <li>Photos stay on your iPhone. They are included in a full <em>Backup</em> but not in a GPX file.</li>
+  <li>When Navigate is running you can mark waypoints too, so you can note a good camping spot or a hazard on the way back.</li>
+</ul>
+</section>
+
+<section id="dashboard">
+<h2>Dashboard</h2>
+<p>A big, glanceable readout: speed, altitude, heading, trip distance, maximum speed and moving time, in the order you choose. Use it on a handlebar or dash mount. It works without recording. Turn on <strong>Keep screen on while recording</strong> in Settings &rarr; Recording if you want the display to stay lit.</p>
+</section>
+
+<section id="gforce">
+<h2>G-Force &amp; Launch</h2>
+<p>The G-Force tab uses your phone&rsquo;s motion sensors to show the forces you feel. The dot moves the way the vehicle is going: up to accelerate, down to brake, and sideways in turns.</p>
+<div class="two">
+<svg viewBox="0 0 300 300" class="fig" role="img" aria-label="G-Force target">
+  <circle cx="150" cy="150" r="108" fill="rgba(255,255,255,0.04)" stroke="#8b8fa8" stroke-width="3"/>
+  <circle cx="150" cy="150" r="81" fill="none" stroke="#2a2d3a"/><circle cx="150" cy="150" r="54" fill="none" stroke="#2a2d3a"/><circle cx="150" cy="150" r="27" fill="none" stroke="#2a2d3a"/>
+  <path d="M42 150h216M150 42v216" stroke="#3a3d4c"/>
+  <text x="150" y="22" text-anchor="middle" fill="#34c759" font-size="13" font-weight="700">ACCEL</text>
+  <text x="150" y="288" text-anchor="middle" fill="#ff453a" font-size="13" font-weight="700">BRAKE</text>
+  <text x="18" y="150" text-anchor="middle" fill="#4f8cff" font-size="13" font-weight="700" transform="rotate(-90 18 150)">LEFT</text>
+  <text x="282" y="150" text-anchor="middle" fill="#ff9f0a" font-size="13" font-weight="700" transform="rotate(90 282 150)">RIGHT</text>
+  <circle cx="132" cy="118" r="3" fill="#4f8cff" opacity=".25"/><circle cx="127" cy="128" r="4" fill="#4f8cff" opacity=".4"/><circle cx="123" cy="138" r="5" fill="#4f8cff" opacity=".6"/>
+  <circle cx="118" cy="148" r="10" fill="#4f8cff" stroke="#fff" stroke-width="2"/>
+</svg>
+<div>
+<p><strong>Colors:</strong> <span class="sw" style="background:#34c759"></span>accelerating, <span class="sw" style="background:#ff453a"></span>braking, <span class="sw" style="background:#4f8cff"></span>left turn, <span class="sw" style="background:#ff9f0a"></span>right turn. The dot, its trail and the cards take the color of the strongest direction.</p>
+<p>The example shows a left turn: the dot is left of the center and blue.</p>
+</div>
+</div>
+<h3>Cards, peaks and range</h3>
+<ul>
+  <li><strong>Accel / Brake</strong> and <strong>Left / Right</strong> cards show the current force in g.</li>
+  <li><strong>Peaks</strong> keep the strongest Accel, Brake, Left and Right so far. <strong>Max</strong> is the highest <em>combined</em> force, <code>&radic;(left-right&sup2; + accel-brake&sup2;)</code>, which can be higher than any single direction. <strong>Reset</strong> clears all peaks.</li>
+  <li><strong>Range</strong> (0.5, 1, 2, 4, 8 G) sets the outer ring of the target. Use 0.5 or 1 for everyday driving.</li>
+  <li><strong>Zero</strong>: with the vehicle stopped and level, tap Zero so gravity and the phone&rsquo;s mounting angle are removed. Place the phone in its final position first. It works in a dash mount or lying flat.</li>
+</ul>
+<h3>Launch</h3>
+<p>Launch is a timer for acceleration runs. Read the how-to and the safety notes shown on its screen first (you can bring them back with the info button), and use it only on a closed course or where it is legal and safe.</p>
+</section>
+
+<section id="navigate">
+<h2>Navigate a saved route</h2>
+<p>Navigate follows a track you previously recorded or imported: your own hike, a ride shared as a GPX, or the way back to your camp. It works like breadcrumbs: no map data or internet is needed to follow the line.</p>
+<svg viewBox="0 0 640 260" class="fig" role="img" aria-label="Navigate: dotted line from you to the start of the saved route, then the route">
+  <rect width="640" height="260" fill="#10201e" rx="14"/>
+  <path d="M0 200 Q160 160 300 190 T640 120" stroke="#2b3947" stroke-width="12" fill="none"/>
+  <path d="M120 0 Q150 120 220 160 T340 260" stroke="#2b3947" stroke-width="8" fill="none"/>
+  <path d="M300 190 Q390 130 450 150 T560 70 T600 40" stroke="#4f8cff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M70 210 Q140 160 220 170 T300 190" stroke="#ff9f0a" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="0.1 12"/>
+  <circle cx="70" cy="210" r="11" fill="#4f8cff" stroke="#fff" stroke-width="3"/>
+  <circle cx="300" cy="190" r="13" fill="#34c759"/><text x="300" y="195" text-anchor="middle" font-size="14" fill="#fff">⚑</text>
+  <circle cx="600" cy="40" r="13" fill="#ff453a"/><text x="600" y="45" text-anchor="middle" font-size="14" fill="#fff">⚑</text>
+  <g font-size="12" fill="#e8eaf0"><text x="40" y="240">you</text><text x="250" y="222">route start</text><text x="560" y="26">finish</text><text x="140" y="140" fill="#ff9f0a">dotted: leading you to the start</text><text x="430" y="130" fill="#4f8cff">your saved route</text></g>
+</svg>
+<h3>Start navigating</h3>
+<ol>
+  <li>Tap <strong>Navigate</strong> on Record, or the Navigate button on a track&rsquo;s detail screen.</li>
+  <li>Choose the <strong>track</strong>, then the <strong>start</strong> and <strong>end</strong> points (the track start or end, or a waypoint). The setup shows distance and an estimate.</li>
+  <li>Set the options: <strong>Record while navigating</strong>, <strong>spoken</strong> guidance, <strong>haptics</strong>, the <strong>off-route distance</strong>, and <strong>Roads and trails to the route</strong>.</li>
+  <li>Start. A direction arrow, the distance to go and your progress appear over the map. <strong>Overview</strong> frames the whole route; <strong>Follow</strong> keeps you centered.</li>
+</ol>
+<h3>What you will see and hear</h3>
+<ul>
+  <li><strong>Off-route</strong>: if you drift farther than your off-route distance, TrackMe tells you and points back to the line. It uses hysteresis so a bad GPS reading does not trigger it falsely.</li>
+  <li><strong>Wrong way</strong>: if you are heading away along the route, you get an alert.</li>
+  <li><strong>Arrival</strong>: when you reach the end point, you are told and can end navigation.</li>
+  <li>Spoken and haptic alerts work while the screen is on.</li>
+</ul>
+<h3>Getting to the start (roads and trails)</h3>
+<p>If you are not at the route&rsquo;s start, TrackMe can draw a <strong>dotted orange</strong> path from you to it. With the <em>Roads and trails to the route</em> option on and a connection, it asks Apple Maps for a walking, cycling or driving path (matching your activity) when the start is within about 30 km, so the dotted line follows real roads and trails. Otherwise it is a straight dotted line. The distance shown under <em>Remaining</em> includes this approach leg plus the route still to go.</p>
+<div class="card warn"><p class="t">Privacy note</p><p>To compute that approach path, your current location and the destination are sent to Apple Maps. Nothing else is sent. Turn the option off to keep everything on the phone; the straight dotted line is used instead.</p></div>
+</section>
+
+<section id="offline">
+<h2>Offline plain map</h2>
+<p>GPS works without a signal, but map tiles need the internet. In the backcountry TrackMe can switch to a <strong>plain map</strong>: a clean background with a grid, a scale bar, your position, the recorded line, waypoints and a Navigate route. It uses almost no data and is very light on battery.</p>
+<ul>
+  <li><strong>When offline</strong> (the default): normal map tiles while you have a connection, the plain map when you do not, and tiles again when the signal returns.</li>
+  <li>You can also choose <strong>Always</strong> or <strong>Never</strong> in <strong>Settings &rarr; Display &rarr; Plain map (no tiles)</strong>.</li>
+  <li>The plain map has its own zoom buttons, a compass, and pinch and pan. A &ldquo;Plain map&rdquo; badge tells you which map you are looking at.</li>
+  <li>You can record a hike with no signal, then Navigate back to your starting point, all on the plain map.</li>
+</ul>
+</section>
+
+<section id="tracks">
+<h2>Tracks &amp; track details</h2>
+<p>The Tracks tab lists every track with its name, activity, date and distance. Tracks you imported show an <strong>IMPORTED</strong> label.</p>
+<svg viewBox="0 0 640 170" class="fig" role="img" aria-label="Speed-colored track legend">
+  <defs><linearGradient id="spd" x1="0" x2="1"><stop offset="0" stop-color="#d93025"/><stop offset=".5" stop-color="#e8c21a"/><stop offset="1" stop-color="#2fbf4a"/></linearGradient></defs>
+  <rect x="40" y="30" width="560" height="22" rx="11" fill="url(#spd)"/>
+  <text x="40" y="76" fill="#e8eaf0" font-size="13">Slow</text><text x="600" y="76" fill="#e8eaf0" font-size="13" text-anchor="end">Fast</text>
+  <text x="40" y="120" fill="#8b8fa8" font-size="13">The line on a track&rsquo;s map is colored by speed, with the slowest and fastest speeds shown in the legend.</text>
+  <text x="40" y="142" fill="#8b8fa8" font-size="13">Arrows on the line show the direction you traveled.</text>
+</svg>
+<h3>Inside a track</h3>
+<ul>
+  <li><strong>Map</strong> with speed colors, start and finish flags, waypoints and direction arrows.</li>
+  <li><strong>Statistics</strong>: distance, time, moving time, average speed, maximum speed, climb and descent, altitude range.</li>
+  <li><strong>Waypoints</strong> with their notes and photos.</li>
+  <li><strong>Rename</strong>, change the <strong>activity</strong>, <strong>continue</strong> a track by recording a new segment on it, or <strong>delete</strong> it.</li>
+  <li><strong>Navigate</strong>, <strong>Export</strong> and <strong>Add to Apple Health</strong> from the toolbar.</li>
+</ul>
+<p>New tracks are named automatically with the activity, the town and the date; rename them any time.</p>
+<p>If TrackMe is closed unexpectedly during a recording (a crash or a dead battery), it recovers the track the next time you open it.</p>
+</section>
+
+<section id="import-export">
+<h2>Import, export &amp; backup</h2>
+<h3>Export</h3>
+<ul>
+  <li><strong>GPX file</strong>: the standard format understood by Strava&rsquo;s website, Garmin, Komoot, Apple Maps tools and most other apps. Includes the track, times and waypoints.</li>
+  <li><strong>Backup (with photos)</strong>: a complete TrackMe file with all statistics and waypoint photos, for archiving or moving to another iPhone.</li>
+</ul>
+<p>Open a track and use the share button in the toolbar. The iOS share sheet lets you save to Files, AirDrop it or send it by email.</p>
+<h3>Import</h3>
+<p>In <strong>Tracks</strong>, open the <strong>Import</strong> menu and choose <strong>GPX</strong> or <strong>Backup</strong>. You can select several files at once. Imported tracks are marked <strong>IMPORTED</strong>. If a GPX has no timing information, TrackMe still imports the route (so you can navigate it) but does not invent times, speeds or moving time.</p>
+<div class="card tip"><p class="t">Sending a track to Strava</p><p>Export the GPX and upload it on strava.com (Upload activity &rarr; File). TrackMe does not connect to Strava directly.</p></div>
+</section>
+
+<section id="health">
+<h2>Apple Health</h2>
+<p>TrackMe can add finished <strong>walks, hikes, runs and bike rides</strong> to Apple Health as workouts, with distance, elevation gain and the route map. It only writes workouts. It never reads your Health data, and nothing leaves your iPhone.</p>
+<ul>
+  <li><strong>By hand</strong>: open a saved track and choose <strong>Export &rarr; Add to Apple Health</strong>. It then shows <em>In Apple Health</em> so it is never added twice.</li>
+  <li><strong>Automatically</strong>: in <strong>Settings &rarr; Display &rarr; Apple Health</strong>, turn on Walks, Hikes, Runs and/or Bike rides. A new recording of that activity is added as soon as you save it. Turning a switch on asks for Health permission right away.</li>
+  <li>Long stops in the middle of a recording are marked as pauses, so the active time in Health matches TrackMe.</li>
+  <li>Travel and Other tracks and imported GPX tracks are never sent.</li>
+</ul>
+<p><strong>If permission was denied:</strong> open the Health app, tap your picture, choose <em>Apps</em> &rarr; <em>TrackMe</em>, and turn on Workouts and Workout Routes. Deleting a track in TrackMe does not delete its workout from Health.</p>
+</section>
+
+<section id="settings">
+<h2>Settings reference</h2>
+<p>Settings has three pages along the top: <strong>Recording</strong>, <strong>Display</strong> and <strong>Privacy &amp; About</strong>.</p>
+<h3>Recording page</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Default activity</td><td>The activity selected when you open Record.</td></tr>
+  <tr><td>GPS profile</td><td>A balance of detail and battery. <em>Custom</em> lets you set <strong>Point spacing</strong> (how far you move before a point is saved), <strong>GPS mode</strong> (low power or full) and <strong>Ignore fixes worse than</strong> (readings less accurate than this are dropped). Changes apply to the next recording.</td></tr>
+  <tr><td>Keep screen on while recording</td><td>Stops the screen from locking, for a mount or a quick glance. Uses more battery.</td></tr>
+  <tr><td>Confirm before starting</td><td>Asks you to confirm the activity when you tap Start, so you never record a walk as a bike ride.</td></tr>
+  <tr><td>Haptic feedback</td><td>Small taps for start, pause, resume, stop and auto-pause.</td></tr>
+  <tr><td>Auto-pause when stopped</td><td>Main switch plus a stand-still speed for each activity. Set an activity to <strong>Off</strong> (0) to disable it for that activity only.</td></tr>
+  <tr><td>Spoken markers</td><td>Announce every mile, kilometer or time interval, and choose what is read out: total distance, elapsed time, pace or speed since the last marker, average pace or speed, and climb so far. <em>Hear an example</em> plays one.</td></tr>
+</table>
+<h3>Display page</h3>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Units</td><td>Metric or imperial for all values.</td></tr>
+  <tr><td>Map follows you</td><td>The follow mode when the app starts: north up or heading up.</td></tr>
+  <tr><td>Auto-zoom with speed</td><td>Whether the map zooms with your speed when the app starts. The on-map button changes it on the fly.</td></tr>
+  <tr><td>Smooth route line</td><td>Rounds off small GPS wiggles in the drawn line.</td></tr>
+  <tr><td>Color saved routes by speed</td><td>Colors a saved track from slow to fast.</td></tr>
+  <tr><td>Plain map (no tiles)</td><td>When offline (default), Always or Never. See Offline plain map.</td></tr>
+  <tr><td>Auto night mode</td><td>Dims and darkens the app when it is dark. <em>Detect darkness by</em> chooses the screen brightness or sunset-to-sunrise, and <em>Dimming</em> sets how dark.</td></tr>
+  <tr><td>Appearance</td><td>Shown when auto night mode is off: <strong>Follow iPhone</strong>, <strong>Light</strong> or <strong>Dark</strong> all the time.</td></tr>
+  <tr><td>Apple Health</td><td>Which activities are added to Health automatically.</td></tr>
+  <tr><td>Voice</td><td>Turn tap-to-speak on data boxes on or off.</td></tr>
+  <tr><td>Drag Race</td><td>Show the Launch how-to and safety notes each time you open the screen.</td></tr>
+</table>
+<h3>Privacy &amp; About page</h3>
+<p>Shows your location permission, a shortcut to iOS Location settings, links to this guide, the privacy policy and support, and the app version.</p>
+<p>TrackMe is available in <strong>English</strong> and <strong>French</strong> and follows your iPhone&rsquo;s language.</p>
+</section>
+
+<section id="battery">
+<h2>Battery &amp; accuracy tips</h2>
+<ul>
+  <li>Start from a place with a clear view of the sky and wait for the GPS band to show a good signal before you tap Start.</li>
+  <li>For all-day hikes pick a lower-power <strong>GPS profile</strong>, or use Custom with wider point spacing, and dim the screen. Recording works with the screen off.</li>
+  <li>Keep the phone where it can see the sky: a shoulder-strap or hip pocket beats the bottom of a pack.</li>
+  <li>The plain map and a dark appearance both save power on an OLED screen.</li>
+  <li>Auto-pause trims stops and keeps stats honest; for a very slow activity lower its limit or switch it off for that activity.</li>
+  <li>Low Power Mode, Airplane mode with Wi-Fi off, and cold weather can all reduce GPS update rates or battery life. GPS itself works in Airplane mode.</li>
+</ul>
+</section>
+
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+<h3>The GPS band is yellow or red, or my track is jumpy</h3>
+<p>Move to open sky, make sure Precise Location is on (Settings &rarr; Privacy &amp; About), and wait a few seconds. With the Custom GPS profile, a lower &ldquo;Ignore fixes worse than&rdquo; limit gives a cleaner line but may skip points when the signal is weak.</p>
+<h3>Recording stops when I lock the phone</h3>
+<p>Set Location access to <em>Always</em> (or While Using) and confirm Background App Refresh is not blocking the app in iOS settings. Start the recording while the app is open.</p>
+<h3>The map is empty or shows gray tiles</h3>
+<p>Tiles need a connection. Set Plain map to <em>When offline</em> in Settings &rarr; Display, so TrackMe shows the plain map whenever you have no connection.</p>
+<h3>Auto-pause pauses too often, or never pauses</h3>
+<p>Raise the speed limit for that activity if it pauses while you are still moving slowly; lower it, or set it to Off, if it triggers when you are crawling uphill.</p>
+<h3>My moving time is shorter than my time</h3>
+<p>That is normal: moving time counts only periods above the stand-still speed. It is never longer than Time.</p>
+<h3>Add to Apple Health says it is not allowed</h3>
+<p>Enable Workouts and Workout Routes for TrackMe in the Health app (picture &rarr; Apps &rarr; TrackMe).</p>
+<h3>I imported a GPX and it has no speed or time</h3>
+<p>That GPX did not contain timestamps. You can still view and navigate it.</p>
+<div class="card"><p>Still stuck? See <a href="support.html">Support</a> or email <a href="mailto:jghalam@yahoo.com">jghalam@yahoo.com</a> with your iOS version and a short description.</p></div>
+</section>
+
+<section id="privacy">
+<h2>Privacy at a glance</h2>
+<ul>
+  <li>No accounts, no analytics, no ads and no iCloud. Tracks, waypoints and photos are stored only on your iPhone.</li>
+  <li>Map tiles come from Apple Maps. If you use road and trail routing to the start of a route, your current position and the destination go to Apple Maps for that request.</li>
+  <li>Apple Health access is write-only and happens only when you add a workout.</li>
+  <li>Exports are files you choose where to send.</li>
+</ul>
+<p>The full details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <p>© 2026 TrackMe &nbsp;·&nbsp; <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="support.html">Support</a> &nbsp;·&nbsp; <a href="https://ghalam.net/">Ghalam.net</a></p>
+</footer>
+
+</body>
+</html>
